@@ -1,12 +1,13 @@
-# [Projektname]
+# Smarthome by okapi
 
 ### Kurzbeschreibung des Projekts
 [Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
 
 ### Gruppenmitglieder
-[Vorname Name]  
-[Vorname Name]  
-[Vorname Name]  
-[Vorname Name]                                                                                              [Vorname Name] 
+Till Borcherding  
+Thomas Böke  
+Philipp Huhnke 
+Sebastian Knoche
+Felix Müller
 
-###
+### Viel Spaß mit unserem Projekt
