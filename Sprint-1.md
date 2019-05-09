@@ -25,6 +25,11 @@
 * **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
 * [...]
+#### [Vorname Nachname]:
+* **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
+* **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
+* [...]
 
 
 ***
