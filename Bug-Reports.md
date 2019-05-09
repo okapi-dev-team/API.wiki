@@ -1,6 +1,6 @@
 ## 1. Bug-Report ([Vorname, Nachname])
 
-### Lfd.Nr.:            [Nummer]
+### Lfd. Nr.:           [Nummer]
 ### Revision:           [Revisionsnr.]
 ### Bearbeiter:         [Vorname Nachname]
 ### Fehlerbeschreibung: [Was passiert wann?]
@@ -12,7 +12,7 @@
 
 ## 2. Bug-Report ([Vorname, Nachname])
 
-### Lfd.Nr.:            [Nummer]
+### Lfd. Nr.:           [Nummer]
 ### Revision:           [Revisionsnr.]
 ### Bearbeiter:         [Vorname Nachname]
 ### Fehlerbeschreibung: [Was passiert wann?]
@@ -25,7 +25,7 @@
 
 ## 3. Bug-Report ([Vorname, Nachname])
 
-### Lfd.Nr.:            [Nummer]
+### Lfd. Nr.:           [Nummer]
 ### Revision:           [Revisionsnr.]
 ### Bearbeiter:         [Vorname Nachname]
 ### Fehlerbeschreibung: [Was passiert wann?]
@@ -37,7 +37,7 @@
 
 ## 4. Bug-Report ([Vorname, Nachname])
 
-### Lfd.Nr.:            [Nummer]
+### Lfd. Nr.:           [Nummer]
 ### Revision:           [Revisionsnr.]
 ### Bearbeiter:         [Vorname Nachname]
 ### Fehlerbeschreibung: [Was passiert wann?]
@@ -49,7 +49,7 @@
 
 ## 5. Bug-Report ([Vorname, Nachname])
 
-### Lfd.Nr.:            [Nummer]
+### Lfd. Nr.:           [Nummer]
 ### Revision:           [Revisionsnr.]
 ### Bearbeiter:         [Vorname Nachname]
 ### Fehlerbeschreibung: [Was passiert wann?]
