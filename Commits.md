@@ -1,6 +1,6 @@
 ## Zu bewertende Commits:
 
-### [Vorname Nachname]:
+### Till Borcherding:
 
 * [Revisionsnummer - Commit 1]
 * [Revisionsnummer - Commit 2]
@@ -13,7 +13,7 @@
 * [Revisionsnummer - Commit 9]
 * [Revisionsnummer - Commit 10]
 
-### [Vorname Nachname]:
+### Thomas Böke:
 
 * [Revisionsnummer - Commit 1]
 * [Revisionsnummer - Commit 2]
@@ -26,7 +26,7 @@
 * [Revisionsnummer - Commit 9]
 * [Revisionsnummer - Commit 10]
 
-### [Vorname Nachname]:
+### Philipp Huhnke:
 
 * [Revisionsnummer - Commit 1]
 * [Revisionsnummer - Commit 2]
@@ -39,7 +39,7 @@
 * [Revisionsnummer - Commit 9]
 * [Revisionsnummer - Commit 10]
 
-### [Vorname Nachname]:
+### Sebastian Knoche:
 
 * [Revisionsnummer - Commit 1]
 * [Revisionsnummer - Commit 2]
@@ -52,7 +52,7 @@
 * [Revisionsnummer - Commit 9]
 * [Revisionsnummer - Commit 10]
 
-### [Vorname Nachname]:
+### Felix Müller:
 
 * [Revisionsnummer - Commit 1]
 * [Revisionsnummer - Commit 2]
