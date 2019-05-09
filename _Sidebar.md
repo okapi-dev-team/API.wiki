@@ -1,4 +1,5 @@
 ![Sidebar_Header](https://github.com/okapi-dev-team/API/blob/master/sidebarheader.png)
+![Okapi](https://github.com/okapi-dev-team/API/blob/master/okapi%20coding.png)
 
 1. [[Home]]
 2. [[User-Stories]]
