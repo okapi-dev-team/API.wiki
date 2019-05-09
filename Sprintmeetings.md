@@ -35,6 +35,8 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
+***
+
 # 2. Sprintmeeting ([Datum])
 ## Anwesende Gruppenmitglieder 
 
@@ -48,6 +50,11 @@
 
 ## [...]
 
+***
+
+# blabla. Sprintmeeting ([Datum])
+
+***
 
 # 10. Sprintmeeting ([Datum])
 ## Anwesende Gruppenmitglieder 
