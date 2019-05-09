@@ -1,4 +1,4 @@
-[[/49390407.png|Sidebar_header]]
+[[49390407.png|Sidebar_header]]
 
 1. [[Home]]
 2. [[User-Stories]]
