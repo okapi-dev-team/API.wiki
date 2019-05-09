@@ -9,6 +9,7 @@
 
 ### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
+
 ## 2. Bug-Report ([Vorname, Nachname])
 
 ### Lfd.Nr.:            [Nummer]
@@ -19,6 +20,7 @@
 ### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 ### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
+
 
 
 ## 3. Bug-Report ([Vorname, Nachname])
@@ -32,6 +34,7 @@
 
 ### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
+
 ## 4. Bug-Report ([Vorname, Nachname])
 
 ### Lfd.Nr.:            [Nummer]
@@ -42,6 +45,7 @@
 ### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 ### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
+
 
 ## 5. Bug-Report ([Vorname, Nachname])
 
