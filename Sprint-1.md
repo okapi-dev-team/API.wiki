@@ -42,7 +42,7 @@
  2. [Vorname Nachname]
  3. [Vorname Nachname]
  4. [Vorname Nachname]
-
+ 5. [Vorname Nachname]
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
 * **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
