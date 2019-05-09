@@ -9,6 +9,8 @@
 
 ### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
+***
+
 
 ## 2. Bug-Report ([Vorname, Nachname])
 
