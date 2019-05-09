@@ -1,5 +1,7 @@
 [[/img/Users/Felix/Documents/Uni/Grundl. der autom. Informationsv./49390407.png|Sidebar_header]]
-[[/49390407.png|Sidebar_header]]
+[[/master/49390407.png|Sidebar_header]]
+
+
 
 
 1. [[Home]]
