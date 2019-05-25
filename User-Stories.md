@@ -1,4 +1,4 @@
-## User Story 1 ([Vorname Nachname])
+## User-Story 1 ([Vorname Nachname])
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -11,7 +11,7 @@
 
 ***
 
-## User Story 2 ([Vorname Nachname])
+## User-Story 2 ([Vorname Nachname])
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -24,7 +24,7 @@
 
 ***
 
-## User Story 3 ([Vorname Nachname])
+## User-Story 3 ([Vorname Nachname])
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -37,7 +37,7 @@
 
 ***
 
-## User Story 4 ([Vorname Nachname])
+## User-Story 4 ([Vorname Nachname])
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -50,7 +50,7 @@
 
 ***
 
-## User Story 5 ([Vorname Nachname])
+## User-Story 5 ([Vorname Nachname])
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
