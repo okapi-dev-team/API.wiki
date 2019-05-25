@@ -54,6 +54,7 @@
 #### Aufgaben 
 * **[A.1.1]:** [...]
 
+
 ### User-Story 2 - [in Bearbeitung]
 #### Zielkriterien
 * **[Z.2.1.]:** [abgeschlossen] 
@@ -63,6 +64,7 @@
 
 #### Aufgaben 
 * **[A.2.1]:** [...]
+
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
