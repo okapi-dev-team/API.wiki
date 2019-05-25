@@ -67,7 +67,7 @@
 * **[Z.3.2]**: [in Bearbeitung]
 * [...]
 
-# Aufgaben aus User-Story 3
+#### Aufgaben aus User-Story 3
 * **[A.3.1]:** [...]
 
 ## Retrospektive
