@@ -9,14 +9,24 @@
 
 ### Anwesende Gruppenmitglieder 
 #### [Vorname Nachname]:
+* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
 #### [Vorname Nachname]:
+* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
 #### [Vorname Nachname]:
+* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
 #### [Vorname Nachname]:
+* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
 #### [Vorname Nachname]:
+* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
 
 
@@ -37,7 +47,10 @@
 ### User-Story 1 - [abgeschlossen]
 ### User-Story 2 - [abgeschlossen]
 ### User-Story 3 - [abgeschlossen]
-* **[Z.3.4]:** [abgeschlossen] ([Revisionsnummer])
+### User-Story 4 - [abgeschlossen]
+* **[???]** 
+### User-Story 5 - [abgeschlossen]
+* **[???]**
 
 [...]
 ## Retrospektive
