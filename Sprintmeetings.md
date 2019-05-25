@@ -8,7 +8,7 @@
 ##### Geplant
 * [A.1.1.3]
 * [A.1.1.4]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme
 * [Optional können hier aufgetretene Probleme beschrieben werden.]
 
 ### [Vorname Nachname]:
@@ -16,7 +16,7 @@
 * [...]
 ##### Geplant
 * [...]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme
 * [...]
 
 ### [Vorname Nachname]:
@@ -24,7 +24,7 @@
 * [...]
 ##### Geplant
 * [...]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme
 * [...]
 
 ### [Vorname Nachname]:
@@ -32,9 +32,16 @@
 * [...]
 ##### Geplant
 * [...]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme 
 * [...]
 
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme 
+* [...]
 ***
 
 # 2. Sprintmeeting ([Datum])
@@ -45,7 +52,39 @@
 * [...]
 ##### Geplant
 * [...]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme 
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme 
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme 
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme 
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme 
 * [...]
 
 ## [...]
@@ -63,5 +102,5 @@
 * [...]
 ##### Geplant
 * [...]
-##### Aufgetretene Probleme (optional)
+##### Aufgetretene Probleme 
 * [...]
