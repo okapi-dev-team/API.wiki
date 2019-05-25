@@ -50,15 +50,25 @@
 * **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
 
+### Aufgaben aus User-Story 1
+* **[A.1.1]:** [...]
+
 ### User-Story 2 - [in Bearbeitung]
-* **[A2.1.1]:** [abgeschlossen] 
-* **[A2.1.2]:** [in Bearbeitung] 
-* **[A2.1.3]:** [nicht begonnen] 
+* **[Z.2.1.]:** [abgeschlossen] 
+* **[Z.2.1.]:** [in Bearbeitung] 
+* **[Z.2.1.]:** [nicht begonnen] 
 * [...]
+
+### Aufgaben aus User-Story 2
+* **[A.2.1]:** [...]
 
 ### User-Story 3 - [in Bearbeitung]
 * **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[A3.2.1]**: [in Bearbeitung]
+* **[Z.3.2]**: [in Bearbeitung]
 * [...]
+
+### Aufgaben aus User-Story 3
+* **[A.3.1]:** [...]
+
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
