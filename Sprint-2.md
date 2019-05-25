@@ -38,15 +38,15 @@
 * **[Z.2.3]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.2.4]:** [abgeschlossen] ([Revisionsnummer])
 
-### User-Story 3 - [abgeschlossen]
+### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
 * **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.4]:** [in Bearbeitung] ([Revisionsnummer])
 
 #### Aufgaben 
-* **[A.1.1]:** [...]
+* **[A.1.4.1]:** [...]
 
 
 ### User-Story 4 - [in Bearbeitung]
