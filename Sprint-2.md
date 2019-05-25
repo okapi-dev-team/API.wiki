@@ -42,7 +42,9 @@
 
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
+* **[???]**
 ### User-Story 2 - [abgeschlossen]
+* **[???]**
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
