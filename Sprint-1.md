@@ -45,6 +45,7 @@
  5. [Vorname Nachname]
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
+*Das Folgende noch alles angeben??*
 #### Zielkriterien
 * **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
