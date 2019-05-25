@@ -51,7 +51,7 @@
 * **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
 
-### Aufgaben 
+#### Aufgaben 
 * **[A.1.1]:** [...]
 
 ### User-Story 2 - [in Bearbeitung]
