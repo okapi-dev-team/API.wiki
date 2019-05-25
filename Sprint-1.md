@@ -45,29 +45,32 @@
  5. [Vorname Nachname]
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
+#### Zielkriterien
 * **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
 
-### Aufgaben aus User-Story 1
+### Aufgaben 
 * **[A.1.1]:** [...]
 
 ### User-Story 2 - [in Bearbeitung]
+#### Zielkriterien
 * **[Z.2.1.]:** [abgeschlossen] 
 * **[Z.2.1.]:** [in Bearbeitung] 
 * **[Z.2.1.]:** [nicht begonnen] 
 * [...]
 
-### Aufgaben aus User-Story 2
+#### Aufgaben 
 * **[A.2.1]:** [...]
 
 ### User-Story 3 - [in Bearbeitung]
+#### Zielkriterien
 * **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.3.2]**: [in Bearbeitung]
 * [...]
 
-#### Aufgaben aus User-Story 3
+#### Aufgaben
 * **[A.3.1]:** [...]
 
 ## Retrospektive
