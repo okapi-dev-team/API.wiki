@@ -52,6 +52,6 @@
 ### User-Story 5 - [abgeschlossen]
 * **[???]**
 
-[...]
+
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
