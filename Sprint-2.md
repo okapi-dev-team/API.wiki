@@ -38,11 +38,37 @@
 * **[Z.2.3]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.2.4]:** [abgeschlossen] ([Revisionsnummer])
 
-### User-Story 3 - [in Bearbeitung]
-* **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.3.2]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.3.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[A.3.3.1]:** [in Bearbeitung] 
+### User-Story 3 - [abgeschlossen]
+#### Zielkriterien
+* **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
+
+#### Aufgaben 
+* **[A.1.1]:** [...]
+
+
+### User-Story 4 - [in Bearbeitung]
+#### Zielkriterien
+* **[Z.2.1.]:** [abgeschlossen] 
+* **[Z.2.1.]:** [in Bearbeitung] 
+* **[Z.2.1.]:** [nicht begonnen] 
 * [...]
+
+#### Aufgaben 
+* **[A.2.1]:** [...]
+
+
+### User-Story 5 - [in Bearbeitung]
+#### Zielkriterien
+* **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.3.2]**: [in Bearbeitung]
+* [...]
+
+#### Aufgaben
+* **[A.3.1]:** [...]
+
+
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
