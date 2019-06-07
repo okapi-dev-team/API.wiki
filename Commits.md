@@ -30,7 +30,7 @@
 
 * Commit 1 - Revisionsnummer: 4f5af06d71044830913e79f356837617b1ce3fb0
 * Commit 2 - Revisionsnummer: e99fe04718da91d470823a1cb0b246e2d1ff513e
-* [Revisionsnummer - Commit 3]
+* Commit 3 - Revisionsnummer: c6b92ff37c48d055cd9a617cd5e49e2d577a4e4b
 * [Revisionsnummer - Commit 4]
 * [Revisionsnummer - Commit 5]
 * [Revisionsnummer - Commit 6]
@@ -43,7 +43,7 @@
 
 * Commit 1 - Revisionsnummer: b2ff858cb05f648b92c3db48987725ebd4784601
 * Commit 2 - Revisionsnummer: c743ed9255d675d365bc75c42049f8193c295235
-* [Revisionsnummer - Commit 3]
+* Commit 3 - Revisionsnummer: 232f806406cc26ef3b23d5840491802b2f156db3
 * [Revisionsnummer - Commit 4]
 * [Revisionsnummer - Commit 5]
 * [Revisionsnummer - Commit 6]
