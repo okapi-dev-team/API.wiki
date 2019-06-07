@@ -9,7 +9,7 @@ Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses/Gru
 
 * Z1.1: Der Status und die Zugriffsrechte des Chipinhabers werden erkannt und ausgelesen
 * Z1.2: Abgleich der Karte mit der angelegten Datenbank, ob der Chipinhaber hinterlegt ist 
-* Z1.3: Nur ein autorisierter Chipinhaber kann die Alarmanlage über Knöpfe bedienen, andere Chipkarten erhalten keinen Zugriff
+* Z1.3: Nur ein autorisierter Chipinhaber kann die Alarmanlage über Knöpfe bedienen, andere Chipkarten erhalten      keinen Zugriff
 * Z1.4: Das Display zeigt vor und nach der Autorisierung und Bedienung automatisch Datum und Uhrzeit an 
 
 ***
