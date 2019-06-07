@@ -20,10 +20,10 @@ Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses/Gru
 
 ### Zielkriterien
 
-* Z2.1: [...]
-* Z2.2: [...]
-* Z2.3: [...]
-* Z2.4: [...]
+* Z2.1: Bei aktivierter Alarmanlage, gibt der Bewegungssensor ein Signal an den Aduino weiter, sobald eine Bewegung detektiert wird 
+* Z2.2: Wird der Bewegungssensor ausgelöst, wird ein akustisches Signal zur Warnung ausgegeben
+* Z2.3: Durch das ausgegebene Signal bei ausgelöstem Bewegungssensor wird eine Lampe als visuelles Signal eingeschaltet
+* Z2.4: Bei einem Auslösen der Alarmanlage, wird die Uhrzeit und das Datum des Auslösezeitpunktes protokoliert
 
 ***
 
@@ -33,10 +33,10 @@ Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses/Gru
 
 ### Zielkriterien
 
-* Z3.1: [...]
-* Z3.2: [...]
-* Z3.3: [...]
-* Z3.4: [...]
+* Z3.1: Auf der graphischen Oberfläche werden die einzelnen aktuellen Sensorwerte angezeigt
+* Z3.2: Steuerung der Jalousien im Haus und des Fensters im Gewächshaus über die graphische Oberfläche
+* Z3.3: Auf der graphischen Oberfläche werden Datum, Uhrzeit und Zeichen(?) des angemeldeten Nutzers angezeigt
+* Z3.4: Protokollausgabe der An-/Abmeldeereignisse,sowie der Auslösepunkte der Alarmanlage nur für den „Master“, welche alle Zugriffrechte besitzt
 
 ***
 
