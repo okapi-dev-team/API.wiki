@@ -1,17 +1,20 @@
-## User-Story 1 ([Vorname Nachname])
+**[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]**
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+
+## User-Story 1 (Philipp Huhnke)
+
+Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses/Grundstücks haben, (die mir das aktuelle Datum und die Uhrzeit anzeigt und) mit welcher ich eine Alarmanlage steuern kann, weil nur die befugten Chipinhaber die Alarmanlage bedienen können sollen.
 
 ### Zielkriterien
 
-* Z1.1: [...]
-* Z1.2: [...]
-* Z1.3: [...]
-* Z1.4: [...]
+* Z1.1: Der Status und die Zugriffsrechte des Chipinhabers werden erkannt und ausgelesen
+* Z1.2: Abgleich der Karte mit der angelegten Datenbank, ob der Chipinhaber hinterlegt ist 
+* Z1.3: Nur ein autorisierter Chipinhaber kann die Alarmanlage über Knöpfe bedienen, andere Chipkarten erhalten keinen Zugriff
+* Z1.4: Das Display zeigt vor und nach der Autorisierung und Bedienung automatisch Datum und Uhrzeit an 
 
 ***
 
-## User-Story 2 ([Vorname Nachname])
+## User-Story 2 (Thomas Böke)
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -24,7 +27,7 @@
 
 ***
 
-## User-Story 3 ([Vorname Nachname])
+## User-Story 3 (Till Borcherding)
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -37,7 +40,7 @@
 
 ***
 
-## User-Story 4 ([Vorname Nachname])
+## User-Story 4 (Sebastian Knoche)
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
@@ -50,7 +53,7 @@
 
 ***
 
-## User-Story 5 ([Vorname Nachname])
+## User-Story 5 (Felix Müller)
 
 [Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
