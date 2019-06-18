@@ -1,4 +1,4 @@
-# Smarthome by okapi LOL
+# Smarthome by okapi 
 
 ### Kurzbeschreibung des Projekts
 Das Smarthome by okapi ist eine Homesteuerung mit welcher unterschiedliche Funktionen des Hauses zentral verwaltet werden können.
