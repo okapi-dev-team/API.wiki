@@ -38,11 +38,11 @@
 
 # Sprintabschluss-Meeting  ([Datum])
 ### Anwesende Gruppenmitglieder 
- 1. [Vorname Nachname]
- 2. [Vorname Nachname]
- 3. [Vorname Nachname]
- 4. [Vorname Nachname]
- 5. [Vorname Nachname]
+ 1. Till Borcherding
+ 2. Thomas Böke
+ 3. Philipp Huhnke
+ 4. Sebastian Knoche
+ 5. Felix Müller
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
 *??Das Folgende noch alles angeben??*
