@@ -1,4 +1,4 @@
-# Sprintplanung ([Datum])
+# Sprintplanung (03.05.2019)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
@@ -7,25 +7,25 @@
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
-#### [Vorname Nachname]:
+#### Till Borcherding:
 * **[A1.1.1]**: [Formulierung der Aufgabe A1.1.1] (Abhängigkeiten: [nicht vorhanden])
 * **[A1.1.2]**: [Formulierung der Aufgabe A1.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
-#### [Vorname Nachname]:
+#### Thomas Böke:
 * **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
 * **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
-#### [Vorname Nachname]:
+#### Philipp Huhnke:
 * **[A3.1.1]**: [Formulierung der Aufgabe A3.1.1] (Abhängigkeiten: [nicht vorhanden)
 * **[A3.1.2]**: [Formulierung der Aufgabe A3.1.2] (Abhängigkeiten: [A3.1.1])
 * **[A3.1.3]**: [Formulierung der Aufgabe A3.1.3] (Abhängigkeiten: [A3.1.2])
 * [...]
-#### [Vorname Nachname]:
+#### Sebastian Knoche:
 * **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
 * [...]
-#### [Vorname Nachname]:
+#### Felix Müller:
 * **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
