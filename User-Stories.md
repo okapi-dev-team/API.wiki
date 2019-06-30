@@ -1,5 +1,5 @@
 > Die unten aufgeführten User-Stories folgen dem Schema:
-> **[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]**
+> **Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.**
 
 
 ## User-Story 1 (Philipp Huhnke)
