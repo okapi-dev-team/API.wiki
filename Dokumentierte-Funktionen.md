@@ -25,7 +25,7 @@ Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 ***
 
 ## Felix Müller
-**[Funktionsname]** 
+**[Funktionsname]**  
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
