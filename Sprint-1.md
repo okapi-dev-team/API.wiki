@@ -6,6 +6,8 @@
 > 
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
+## ES MÜSSEN NOCH NICHT-CODE AUFGABEN, WIE DIE DOKUMENTIERUNG ODER TESTEN ODER ODER ODER HINZUGEFÜGT WERDEN
+
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
 * **[A1.1.1]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) 
