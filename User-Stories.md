@@ -4,12 +4,12 @@
 
 ## User-Story 1 (Philipp Huhnke)
 
-Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses haben, worauf mir einerseits das Datum und die Uhrzeit anzeigt werden und die mir andererseits eine Steuerung der Alarmanlage ermöglicht, weil dadurch nur befugte Chipinhaber die Alarmanlage bedienen und steuern können.
+Als Hauseigentümer möchte ich eine RFID Zugangskontrolle am Eingang meines Hauses installieren, damit nur befugte Chipinhaber die Alarmanlage bedienen und auf die Heimsteuerung zugreifen können sollen.
 
 ### Zielkriterien
 
-* Z1.1: Der Status und die Zugriffsrechte des Chipinhabers wird erkannt und ausglesen.
-* Z1.2: Abgleich der Karte mit der angelegten Datenbank, ob der Chipinhaber hinterlegt ist.
+* Z1.1: Der Status und die Zugriffsrechte des Chipinhabers werden erkannt und ausgelesen.
+* Z1.2: Abgleich der Karte mit der angelegten Nutzer-Datenbank (Prüfung, ob der Chipinhaber hinterlegt ist).
 * Z1.3: Freigabe der Tasten zur Steuerung der Alarmanlage nur für einen autorisierten Chipinhaber. Andere Chipkarten ermöglichen keinen Zugriff.
 * Z1.4: Auf dem Display wird vor und nach der Autorisierung und Bedienung automatisch das Datum und die Uhrzeit angezeigt.
 
@@ -17,39 +17,37 @@ Als Hauseigentümer möchte ich eine RFID Anmeldung am Eingang meines Hauses hab
 
 ## User-Story 2 (Thomas Böke)
 
-Als Kunstsammler möchte ich meine teuren Kunstwerke vor Einbrüchen sichern, weil sie in Sicherheit sein sollen, wenn ich nicht Zuhause bin.
-
+Als Kunstsammler möchte ich eine Alarmanlage, die meine teuren Kunstwerke vor Diebstahl schützt, in meinem Haus installiert haben, da sie auch wenn ich nicht Zuhause bin, in Sicherheit sein sollen.
 ### Zielkriterien
 
-* Z2.1: Bei aktivierter Alarmanlage, gibt der Bewegungssensor ein Signal an den Arduino weiter, sobald eine Bewegung detektiert wird.
-* Z2.2: Wird der Bewegungssensor ausgelöst, wird ein akustisches Signal zur Warnung ausgegeben.
-* Z2.3: Durch das ausgegebene Signal bei ausgelöstem Bewegungssensor wird eine Lampe als visuelles Signal eingeschaltet. 
+* Z2.1: Die Alarmanlage verfügt über einen Bewegungsmelder zur Erkennung von Bewegungen innerhalb seiner Reichweite.
+* Z2.2: Wird bei aktivierter Alarmanlage der Bewegungsmelder ausgelöst, wird ein akustisches Signal zur Warnung ausgegeben.
+* Z2.3: Durch das ausgegebene Signal bei ausgelöstem Bewegungsmelder wird eine Lampe als visuelles Signal eingeschaltet. 
 * Z2.4: Bei einem Auslösen der Alarmanlage, wird die Uhrzeit und das Datum des Auslösezeitpunktes protokoliert.
 
 ***
 
 ## User-Story 3 (Till Borcherding)
 
-Als Rollstuhlfahrer möchte ich eine Übersicht über die einzelnen Funktionen des Hauses in Form einer graphischen Oberfläche (GUI) haben, weil ich so nicht in jeden einzelnen Raum fahren muss, um diesen zu überprüfen.
-
+Als Rollstuhlfahrer möchte ich eine Übersicht über die einzelnen Funktionen und Sensorwerte des Hauses innerhalb einer graphischen Oberfläche (GUI) angezeigt bekommen, weil ich dann mit meiner eingeschränkten Mobilität nicht jede Stelle meines Hauses mühsam erreichen muss.
 ### Zielkriterien
 
-* Z3.1: Auf der graphischen Oberfläche werden die einzelnen aktuellen Sensorwerte für die Temperatur und die Luftfeuchtigkeit angezeigt.
-* Z3.2: Steuerung eines Fensters im Gewächshaus über die graphische Oberfläche bei ausgeschalteter Alarmanlage.
-* Z3.3: Auf der graphischen Oberfläche werden das Datum, die Uhrzeit und ein Kürzel des angemeldeten Benutzers angezeigt.
-* Z3.4: Protokollausgabe der An-/Abmeldeereignisse, sowie der Auslösezeitpunkte der Alarmanlage nur für den Masterkey, der alle Zugriffsrechte besitzt.
+* Z3.1: Auf der graphischen Oberfläche werden die aktuellen Sensorwerte für die Temperatur, die Luftfeuchtigkeit, die Bodenfeuchtigkeit und die Helligkeit angezeigt.
+* Z3.2: Manuelle Steuerung eines Fensters im Gewächshaus über die graphische Oberfläche.
+* Z3.3: Auf der graphischen Oberfläche werden das Datum, die Uhrzeit und der Name des angemeldeten Benutzers angezeigt.
+* Z3.4: Protokollausgabe der An-/Abmeldeereignisse, sowie der Auslösezeitpunkte der Alarmanlage nur für den Benutzer mit vollen Zugriffsrechten.
 ***
 
 ## User-Story 4 (Sebastian Knoche)
 
-Als Familienmitglied möchte ich, bei deaktivierter Alarmanlage, die Jalousie manuell über eine Fernbedienung steuern können, weil ich zur Bedienung der Jalousie nicht immer bis zu dem Raum laufen möchte, um sie dann vor Ort zu betätigen.
+Als Geschäftsreisender möchte ich bei aktivierter Alarmanlage eine automatische Steuerung der Jalousie, weil ich dadurch einen normalen Tagesrhythmus eines bewohnten Hauses während meiner Abwesenheit simulieren kann.
 
 ### Zielkriterien
 
-* Z4.1: Über einen Abstandssensor sind die Anschlagpunkte der Jalousie für den geöffneten und den geschlossenen Zustand definiert. 
+* Z4.1: Über einen Abstandssensor werden die beiden Endstellungen der Jalousie überwacht.
 * Z4.2: Bei aktiver Alarmanlage wird die Jalousie automatisch über eine Zeitschaltuhr gesteuert.
-* Z4.3: Bei aktiver Alarmanlage soll die Jalousie zusätzlich durch einen Dämmerungssensor gesteuert werden können.
-* Z4.4: Bei deaktivierter Alarmanlage, kann die Jalousie über die Fernbedienung geschlossen oder geöffnet werden.
+* Z4.3: Ein Dämmerungsschalter ermöglicht eine tageslichtabhängige Steuerung der Jalousie.
+* Z4.4: Bei deaktivierter Alarmanlage kann die Jalousie mit einer Fernbedienung geschlossen oder geöffnet werden.
 
 ***
 
@@ -62,4 +60,4 @@ Als Hobbygärtner möchte ich, dass das Fenster in meinem Gewächshaus bei aktiv
 * Z5.1: Eine Messung liefert die aktuellen Daten der Temperatur und der Luftfeuchtigkeit im Gewächshaus.
 * Z5.2: Mit einem Bodenfeuchtigkeitssensor wird die Bodenfeuchtigkeit im Gewächshaus bestimmt.
 * Z5.3: Bei einer Unter- oder Überschreitung der Bodenfeuchtigkeit wird als optisches Warnsignal eine Lampe angeschaltet.
-* Z5.4: Bei aktivierter Alarmanlage wird das Fenster des Gewächshauses automatisch geöffnet bzw. geschlossen, wenn die Sensorwerte der Temperatur oder der Luftfeuchtigkeit deren Sollwerte unter- oder überschreiten.
+* Z5.4: Bei aktivierter Alarmanlage wird das Fenster des Gewächshauses automatisch geöffnet bzw. geschlossen, wenn die Sensorwerte der Temperatur oder der Luftfeuchtigkeit deren Sollwerte über- oder unterschreiten.
