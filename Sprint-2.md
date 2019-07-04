@@ -21,7 +21,7 @@
 #### Philipp Huhnke:
 * **[A3.4.3]**: Übertragung der Benutzerrechte (ALLEINE)
 * **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
-* **[Aa.4]**: Projektschema erstellen und weiterentwickeln
+* **[Aa.4]**: Projektschema weiterentwickeln
 
 #### Sebastian Knoche:
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
