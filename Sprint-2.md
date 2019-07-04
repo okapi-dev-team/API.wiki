@@ -7,7 +7,7 @@
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing (MEHRERE AUFGABEN?)
 * **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
 * **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
 * **[A1.1.6]**: Protokollierung der Anmeldungen 
