@@ -8,19 +8,15 @@
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing (MEHRERE AUFGABEN?)
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
-* **[A1.1.6]**: Protokollierung der Anmeldungen 
 
 #### Thomas Böke:
 * **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI(ALLEINE)
-* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
+
 
 #### Philipp Huhnke:
 * **[A3.4.3]**: Übertragung der Benutzerrechte (ALLEINE)
-* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
 * **[Aa.4]**: Projektschema weiterentwickeln
 
 #### Sebastian Knoche:
