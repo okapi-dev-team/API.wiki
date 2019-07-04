@@ -8,22 +8,33 @@
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing (MEHRERE AUFGABEN?)
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
+* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.6]**: Protokollierung der Anmeldungen 
+* **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen (ALLEINE)
 
 #### Thomas Böke:
 * **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI(ALLEINE)
-
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
+* **[A5.1.1]**: Auslesen des Sensors für die Temperatur und die Luftfeuchtigkeit(ALLEINE)
 
 #### Philipp Huhnke:
 * **[A3.4.3]**: Übertragung der Benutzerrechte (ALLEINE)
 * **[Aa.4]**: Projektschema weiterentwickeln
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
+* **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage (ALLEINE-GENAUER)
 
 #### Sebastian Knoche:
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI (ALLEINE)
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+* **[A5.3.1]**: Einschalten einer LED bei Wertunterschreitung für Bodenfeuchtigkeit (ALLEINE-GENAUER)
+* **[A5.4.3]**: Kombination von Bodenfeuchtigkeitssensor mit LED-Steuerung und automatischer Fenstersteuerung 
 
 #### Felix Müller:
 * **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen 
@@ -33,7 +44,7 @@
 * **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI (ALLEINE)
 * **[A3.4.7]**: Anzeigen des Protokolls dauerhaft bei gültigen Zugriffsrechten auf der GUI (ALLEINE)
 * **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste (ALLEINE)
-
+* **[A5.4.1]**: Servosteuerung des Fenstermotors (ALLEINE-GENAUER?)
 
 ***
 
