@@ -41,7 +41,7 @@ US01_06: KOMBINATION RFID LESER UND TASTERFUNKTION??
 
 ***
 
-# Sprintabschluss-Meeting  ([Datum])
+# Sprintabschluss-Meeting  (07.06.2019)
 ### Anwesende Gruppenmitglieder 
  1. Till Borcherding
  2. Thomas Böke
