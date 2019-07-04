@@ -7,25 +7,36 @@
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
+* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.6]**: Protokollierung der Anmeldungen 
+
 #### Thomas Böke:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI(ALLEINE)
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
+
 #### Philipp Huhnke:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **[A3.4.3]**: Übertragung der Benutzerrechte (ALLEINE)
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
+* **[Aa.4]**: Projektschema erstellen und weiterentwickeln
+
 #### Sebastian Knoche:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI (ALLEINE)
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+
 #### Felix Müller:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen 
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.4.5]**: Protokollausgabe auf der GUI nur für den Master 
+* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI (ALLEINE)
+* **[A3.4.7]**: Anzeigen des Protokolls dauerhaft bei gültigen Zugriffsrechten auf der GUI (ALLEINE)
+* **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste (ALLEINE)
 
 
 ***
