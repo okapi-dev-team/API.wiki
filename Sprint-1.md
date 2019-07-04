@@ -25,6 +25,7 @@
 * **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank (Abhängigkeiten: A1.1.0)
 * **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
 * **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
+* **[Aa.4]**: Projektschema erstellen und weiterentwickeln
 
 #### Sebastian Knoche:
 * **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
