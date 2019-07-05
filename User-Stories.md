@@ -21,8 +21,8 @@ Als Kunstsammler möchte ich eine Alarmanlage, die meine teuren Kunstwerke vor D
 ### Zielkriterien
 
 * Z2.1: Die Alarmanlage verfügt über einen Bewegungsmelder zur Erkennung von Bewegungen innerhalb seiner Reichweite.
-* Z2.2: Wird bei aktivierter Alarmanlage der Bewegungsmelder ausgelöst, wird ein akustisches Signal zur Warnung ausgegeben.
-* Z2.3: Durch das ausgegebene Signal bei ausgelöstem Bewegungsmelder wird eine Lampe als visuelles Signal eingeschaltet. 
+* Z2.2: Wird bei aktivierter Alarmanlage der Bewegungsmelder ausgelöst, wird ein akustisches Signal zur Warnung ausgegeben, ein Ausschalten ist über einen Taster möglich.
+* Z2.3: Durch das ausgegebene Signal bei ausgelöstem Bewegungsmelder wird eine Lampe als visuelles Signal eingeschaltet, ein Ausschalten ist über einen Taster möglich. 
 * Z2.4: Bei einem Auslösen der Alarmanlage, wird die Uhrzeit und das Datum des Auslösezeitpunktes protokoliert.
 
 ***
