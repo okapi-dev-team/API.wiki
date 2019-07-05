@@ -52,13 +52,36 @@
 
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
-### User-Story 2 - [abgeschlossen]
-### User-Story 3 - [abgeschlossen]
-### User-Story 4 - [abgeschlossen]
-* **[???]** 
-### User-Story 5 - [abgeschlossen]
-* **[???]**
 
+### User-Story 2 - [abgeschlossen]
+
+### User-Story 3 - [in Bearbeitung]
+#### Zielkriterien
+* **[Z.3.1]:** [abgeschlossen] ()
+* **[Z.3.2]:** [abgeschlossen] ()
+* **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
+* **[Z.3.4]:** [abgeschlossen] ()
+
+#### Aufgaben
+* **[A.3.1]:** [...]
+
+### User-Story 4 - [in Bearbeitung]
+#### Zielkriterien
+* **[Z.3.1]:** [abgeschlossen] ()
+* **[Z.3.2]:** [abgeschlossen] ()
+* **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
+* **[Z.3.4]:** [abgeschlossen] ()
+
+#### Aufgaben
+* **[A.3.1]:** [...]
+
+### User-Story 5 - [abgeschlossen]
+
+### Dokumentation - GitHub - [in Bearbeitung]
+
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
