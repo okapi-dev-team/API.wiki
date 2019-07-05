@@ -50,7 +50,7 @@
 
 ***
 
-# Sprintabschluss-Meeting  (20.06.2019)
+# Sprintabschluss-Meeting  (27.06.2019)
 ### Anwesende Gruppenmitglieder 
  1. Till Borcherding
  2. Thomas Böke
