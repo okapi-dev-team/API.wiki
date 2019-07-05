@@ -59,41 +59,48 @@
 
 ## Projektstatus
 ### User-Story 1 - [abgeschlossen]
-* **[???]**
+#### Zielkriterien
+* **[Z.1.1]:** [abgeschlossen] (fb0cd9a0b1da82dbbb0c5f9ca8b51562eed9f04d)
+* **[Z.1.2]:** [abgeschlossen] (e99fe04718da91d470823a1cb0b246e2d1ff513e)
+* **[Z.1.3]:** [abgeschlossen] (c179187694c9c5f0eca09a10bc8f6fbedb68e84d)
+* **[Z.1.4]:** [abgeschlossen] (49ea0980393f53f542e82da78edb4323826d12f0)
+
 ### User-Story 2 - [abgeschlossen]
-* **[???]**
+#### Zielkriterien
+* **[Z.2.1.]:** [abgeschlossen] (975fce116b1828fff3dc552e4a7e77895d216fbd)
+* **[Z.2.2.]:** [abgeschlossen] (232f806406cc26ef3b23d5840491802b2f156db3)
+* **[Z.2.3.]:** [abgeschlossen] (232f806406cc26ef3b23d5840491802b2f156db3)
+* **[Z.2.4.]:** [abgeschlossen] (45bc1b1ec2359d81f93913a559d3527f0f854af6)
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.4]:** [in Bearbeitung] ([Revisionsnummer])
+* **[Z.3.1]:** [in Bearbeitung] 
+* **[Z.3.2]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
+* **[Z.3.4]:** [in Bearbeitung]
 
 #### Aufgaben 
 * **[A.1.4.1]:** [...]
 
 
-### User-Story 4 - [in Bearbeitung]
-#### Zielkriterien
-* **[Z.2.1.]:** [abgeschlossen] 
-* **[Z.2.1.]:** [in Bearbeitung] 
-* **[Z.2.1.]:** [nicht begonnen] 
-* [...]
-
-#### Aufgaben 
-* **[A.2.1]:** [...]
-
+### User-Story 4 - [nicht begonnen]
 
 ### User-Story 5 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.3.2]**: [in Bearbeitung]
-* [...]
+* **[Z.5.1]:** [abgeschlossen] (d9f75248f4a8719a7a492d7412c809d1cf17552f)
+* **[Z.5.2]**: [abgeschlossen] (ff94b49be5ea5621fbc6fcb65ab64ebce25a65c6)
+* **[Z.5.3]:** [abgeschlossen] (098f97774d665ad2bb44a7f8767351f6fbc370e8)
+* **[Z.5.4]:** [abgeschlossen] (dabc552d36732bf431169241c744568e0b89a3b4)
+
 
 #### Aufgaben
 * **[A.3.1]:** [...]
 
+### Dokumentation - GitHub - [in Bearbeitung]
+
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
