@@ -60,8 +60,6 @@
 * **[Z.1.4]:** [abgeschlossen] (49ea0980393f53f542e82da78edb4323826d12f0)
 
 #### Aufgaben 
-* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
-* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
 * **[A.1.1]:** [...]
 
 
@@ -82,6 +80,11 @@
 
 ### Dokumentation - GitHub - [in Bearbeitung]
 
+* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
