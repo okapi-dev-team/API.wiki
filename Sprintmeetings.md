@@ -1,4 +1,4 @@
-# 1. Sprintmeeting ([Datum]) - Sprint []
+# 1. Sprintmeeting (25.05.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -45,7 +45,7 @@
 
 ***
 
-# 2. Sprintmeeting ([Datum]) - Sprint []
+# 2. Sprintmeeting (30.05.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -92,7 +92,7 @@
 
 ***
 
-# 3. Sprintmeeting ([Datum]) - Sprint []
+# 3. Sprintmeeting (03.06.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -139,7 +139,7 @@
 
 ***
 
-# 4. Sprintmeeting ([Datum]) - Sprint []
+# 4. Sprintmeeting (06.06.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -186,7 +186,7 @@
 
 ***
 
-# 5. Sprintmeeting ([Datum]) - Sprint []
+# 5. Sprintmeeting (10.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -233,7 +233,7 @@
 
 ***
 
-# 6. Sprintmeeting ([Datum]) - Sprint []
+# 6. Sprintmeeting (17.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -280,7 +280,7 @@
 
 ***
 
-# 7. Sprintmeeting ([Datum]) - Sprint []
+# 7. Sprintmeeting (22.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -327,7 +327,7 @@
 
 ***
 
-# 8. Sprintmeeting ([Datum]) - Sprint []
+# 8. Sprintmeeting (26.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -374,7 +374,7 @@
 
 ***
 
-# 9. Sprintmeeting ([Datum]) - Sprint []
+# 9. Sprintmeeting (01.07.2019) - Sprint 3
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -421,7 +421,7 @@
 
 ***
 
-# 10. Sprintmeeting ([Datum]) - Sprint []
+# 10. Sprintmeeting (03.07.2019) - Sprint 3
 ## Anwesende Gruppenmitglieder 
 ### [Vorname Nachname]:
 ##### Bearbeitet
