@@ -13,6 +13,7 @@
 #### Till Borcherding:
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) 
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
 
 #### Thomas Böke:
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
