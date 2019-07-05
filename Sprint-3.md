@@ -16,7 +16,7 @@
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 
 #### Thomas Böke:
-* **[A3.3.9]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
+* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 
 
@@ -57,7 +57,7 @@
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.3.1]:** [abgeschlossen] ()
+* **[Z.3.1]:** [abgeschlossen] (ca373e162ed86f6974d0c6bb07ab99a5ed6f585a)
 * **[Z.3.2]:** [abgeschlossen] ()
 * **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
 * **[Z.3.4]:** [abgeschlossen] ()
