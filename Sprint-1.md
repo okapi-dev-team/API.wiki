@@ -27,11 +27,11 @@
 * **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank (Abhängigkeiten: A1.1.0)
 * **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
 * **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
-* **[Aa.4]**: Projektschema erstellen und weiterentwickeln
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 
 #### Sebastian Knoche:
 * **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
-* **[A1.4.2]**: Uhrzeit-/Datum-Ausgabe auf Arduino Display nur im Ruhezustand
+* **[A1.4.2]**: Uhrzeit-/Datum-Ausgabe auf Arduinodisplay
 * **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
 * **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
 
@@ -39,6 +39,7 @@
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
 * **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ***
 
 ***
