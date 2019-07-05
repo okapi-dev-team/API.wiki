@@ -14,6 +14,7 @@
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) 
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
 * **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
 
 #### Thomas Böke:
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
@@ -37,6 +38,7 @@
 #### Felix Müller:
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
 * **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 ***
 
 ***
