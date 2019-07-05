@@ -77,11 +77,16 @@
 
 ### User-Story 5 - [abgeschlossen]
 
-### Dokumentation - GitHub - [in Bearbeitung]
+### Dokumentation - GitHub - [abgeschlossen]
 
-* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
-* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
-* **[Aa.5]**: Projektschema weiterentwickeln
+* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki [abgeschlossen]
+* **[Aa.4]**: Abschließen der Aufgaben auf dem GloBoard [abgeschlossen]
+* **[Aa.5]**: Projektschema fertigstellen [abgeschlossen]
+* **[Aa.6]**: Funktionsdokumentation schreiben [abgeschlossen]
+* **[Aa.7]**: Bug-Reports schreiben [abgeschlossen]
+* **[Aa.8]**: Anleitung schreiben [abgeschlossen]
+* **[Ac.1]**: Schaltplan bei Fritzing erstellen [abgeschlossen]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen [abgeschlossen]
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
