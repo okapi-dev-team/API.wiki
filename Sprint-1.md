@@ -1,4 +1,4 @@
-# Sprintplanung (28.05.2019)
+# Sprintplanung (23.05.2019)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
