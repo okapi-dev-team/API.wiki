@@ -24,7 +24,8 @@
 * **[A3.4.3]**: Übertragung der Benutzerrechte (ALLEINE)
 * **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
 * **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage (ALLEINE-GENAUER)
-* **[Aa.4]**: Projektschema weiterentwickeln
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln
 
 #### Sebastian Knoche:
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
