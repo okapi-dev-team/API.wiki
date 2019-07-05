@@ -52,24 +52,25 @@
  4. Sebastian Knoche
  5. Felix Müller
 ## Projektstatus
-### User-Story 1 - [abgeschlossen]
-*??Das Folgende noch alles angeben??*
+### User-Story 1 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.1]:** [in Bearbeitung] 
+* **[Z.1.2]:** [abgeschlossen] (e99fe04718da91d470823a1cb0b246e2d1ff513e)
+* **[Z.1.3]:** [abgeschlossen] (c179187694c9c5f0eca09a10bc8f6fbedb68e84d)
+* **[Z.1.4]:** [abgeschlossen] (49ea0980393f53f542e82da78edb4323826d12f0)
 
 #### Aufgaben 
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
 * **[A.1.1]:** [...]
 
 
 ### User-Story 2 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.2.1.]:** [abgeschlossen] 
-* **[Z.2.1.]:** [in Bearbeitung] 
-* **[Z.2.1.]:** [nicht begonnen] 
-* [...]
+* **[Z.2.1.]:** [abgeschlossen] (975fce116b1828fff3dc552e4a7e77895d216fbd)
+* **[Z.2.2.]:** [abgeschlossen] (232f806406cc26ef3b23d5840491802b2f156db3)
+* **[Z.2.3.]:** [abgeschlossen] (232f806406cc26ef3b23d5840491802b2f156db3)
+* **[Z.2.4.]:** [in Bearbeitung]
 
 #### Aufgaben 
 * **[A.2.1]:** [...]
@@ -79,5 +80,9 @@
 ### User-Story 4 - [nicht begonnen]
 ### User-Story 5 - [nicht begonnen]
 
+### Dokumentation - GitHub - [in Bearbeitung]
+
+
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
+- Protokollierung problemhaft vgl Sprint 2
