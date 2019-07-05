@@ -9,15 +9,30 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
+* **[A3.4.8]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
+* **[A3.4.9]**: Restriktion der maximal anzeigbaren Protokolleinträge
+* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern
+* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI
+* **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 
 #### Thomas Böke:
+* **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
+* **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 
 
 #### Philipp Huhnke:
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI
+* **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
+* **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 
 #### Sebastian Knoche:
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
+* **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
+* **[A4.3.1]**: Helligkeit über Fotodiode messen
 
 #### Felix Müller:
-
+* **[A3.4.10]**: Automatische Nutzerrechteaktualisierung an der GUI
+* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
+* **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage
 
 
 
