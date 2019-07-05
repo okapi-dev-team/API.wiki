@@ -18,6 +18,7 @@
 #### Thomas Böke:
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 
+* **[A3.3.9]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
 
 #### Philipp Huhnke:
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI
@@ -27,6 +28,7 @@
 #### Sebastian Knoche:
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
+* **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
 
 #### Felix Müller:
