@@ -58,7 +58,7 @@
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
 * **[Z.3.1]:** [abgeschlossen] (ca373e162ed86f6974d0c6bb07ab99a5ed6f585a)
-* **[Z.3.2]:** [abgeschlossen] ()
+* **[Z.3.2]:** [abgeschlossen] (0ea60e3bd11b2e774892cfd0788aba50beea40f3)
 * **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
 * **[Z.3.4]:** [abgeschlossen] ()
 
@@ -67,10 +67,10 @@
 
 ### User-Story 4 - [in Bearbeitung]
 #### Zielkriterien
-* **[Z.3.1]:** [abgeschlossen] ()
-* **[Z.3.2]:** [abgeschlossen] ()
-* **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
-* **[Z.3.4]:** [abgeschlossen] ()
+* **[Z.4.1]:** [abgeschlossen] (5eef6e829369ba745fad151242d2e0f7de92da21)
+* **[Z.4.2]:** [abgeschlossen] (83d30c0678ddf8c8425140a17b1fa4a05290e778)
+* **[Z.4.3]:** [abgeschlossen] (9edab02a7d32de5471481a1101fb96824d66d6d1)
+* **[Z.4.4]:** [abgeschlossen] (f85366d232356c93729cdd11e2cc9dcaa97ada5f)
 
 #### Aufgaben
 * **[A.3.1]:** [...]
