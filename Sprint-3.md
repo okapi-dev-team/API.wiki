@@ -72,7 +72,16 @@
 * **[Z.3.4]:** [abgeschlossen] (15a140615eecac46fb0aae6a6303027647bd4f76)
 
 #### Aufgaben
-* **[A.3.1]:** [...]
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI
+* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
+* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
+* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern
+* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI
+* **[A3.4.8]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
+* **[A3.4.9]**: Restriktion der maximal anzeigbaren Protokolleinträge
+* **[A3.4.10]**: Automatische Nutzerrechteaktualisierung an der GUI
+
 
 ### User-Story 4 - [abgeschlossen]
 #### Zielkriterien
@@ -82,7 +91,16 @@
 * **[Z.4.4]:** [abgeschlossen] (f85366d232356c93729cdd11e2cc9dcaa97ada5f)
 
 #### Aufgaben
-* **[A.3.1]:** [...]
+* **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
+* **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
+* **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle
+* **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
+* **[A4.3.1]**: Helligkeit über Fotodiode messen
+* **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage
+* **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
+* **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 
+* **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
+
 
 ### User-Story 5 - [abgeschlossen]
 
