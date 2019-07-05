@@ -60,7 +60,7 @@
 * **[Z.3.1]:** [abgeschlossen] (ca373e162ed86f6974d0c6bb07ab99a5ed6f585a)
 * **[Z.3.2]:** [abgeschlossen] (0ea60e3bd11b2e774892cfd0788aba50beea40f3)
 * **[Z.3.3]:** [abgeschlossen] (1986accfe728550c2ce4d3bac27247700e98c911)
-* **[Z.3.4]:** [abgeschlossen] ()
+* **[Z.3.4]:** [abgeschlossen] (15a140615eecac46fb0aae6a6303027647bd4f76)
 
 #### Aufgaben
 * **[A.3.1]:** [...]
