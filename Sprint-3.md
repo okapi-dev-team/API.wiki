@@ -42,7 +42,7 @@
 
 ***
 
-# Sprintabschluss-Meeting  (04.07.2019)
+# Sprintabschluss-Meeting  (XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX)
 ### Anwesende Gruppenmitglieder 
  1. Till Borcherding
  2. Thomas Böke
@@ -55,7 +55,7 @@
 
 ### User-Story 2 - [abgeschlossen]
 
-### User-Story 3 - [in Bearbeitung]
+### User-Story 3 - [abgeschlossen]
 #### Zielkriterien
 * **[Z.3.1]:** [abgeschlossen] (ca373e162ed86f6974d0c6bb07ab99a5ed6f585a)
 * **[Z.3.2]:** [abgeschlossen] (0ea60e3bd11b2e774892cfd0788aba50beea40f3)
@@ -65,7 +65,7 @@
 #### Aufgaben
 * **[A.3.1]:** [...]
 
-### User-Story 4 - [in Bearbeitung]
+### User-Story 4 - [abgeschlossen]
 #### Zielkriterien
 * **[Z.4.1]:** [abgeschlossen] (5eef6e829369ba745fad151242d2e0f7de92da21)
 * **[Z.4.2]:** [abgeschlossen] (83d30c0678ddf8c8425140a17b1fa4a05290e778)
