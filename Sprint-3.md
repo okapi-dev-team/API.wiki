@@ -19,11 +19,14 @@
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 
+* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 
 #### Philipp Huhnke:
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
+* **[Aa.5]**: Projektschema weiterentwickeln
+* **[Aa.8]**: Anleitung schreiben
 
 #### Sebastian Knoche:
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
@@ -35,6 +38,12 @@
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
 * **[A3.4.10]**: Automatische Nutzerrechteaktualisierung an der GUI
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage
+* **[Ac.1]**: Schaltplan bei Fritzing erstellen
+
+#### Gesamte Gruppe:
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 
 
 
