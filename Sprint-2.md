@@ -11,24 +11,24 @@
 * **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
 * **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern
-* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI
-* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
-* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge
+* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern [Abhängigkeit(en): A3.3.5, A3.2.1]
+* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI [Abhängigkeit(en): A5.4.1]
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
+* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [Abhängigkeit(en): A3.4.7]
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen 
 
 #### Thomas Böke:
-* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
-* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
-* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot
-* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen [Abhängigkeit(en): A3.1.2]
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI [Abhängigkeit(en): A3.1.3]
+* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot [Abhängigkeit(en): A3.1.3, A3.3.5]
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02 [Abhängigkeit(en): US01&02 abgeschlossen]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer [Abhängigkeit(en): A3.1.1]
 * **[A5.1.1]**: Auslesen des Sensors für die Temperatur und die Luftfeuchtigkeit
 
 #### Philipp Huhnke:
-* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI
-* **[A3.4.3]**: Übertragung der Benutzerrechte 
-* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI [Abhängigkeit(en): A3.1.4, A5.1.1, A5.2.1]
+* **[A3.4.3]**: Übertragung der Benutzerrechte [Abhängigkeit(en): A1.3.2]
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche [Abhängigkeit(en): US02, A3.4.5 ]
 * **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage [Abhängigkeit(en): A5.4.1, A2.2.2]
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
 * **[Aa.5]**: Projektschema weiterentwickeln
@@ -37,20 +37,20 @@
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion [Abhängigkeit(en): A1.1.4, A2.2.2, A2.3.2]
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
-* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
-* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche [Abhängigkeit(en): A3.4.1, A3.1.2]
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI [Abhängigkeit(en): A3.4.2]
 * **[A5.3.1]**: Einschalten einer LED bei Wertunterschreitung für Bodenfeuchtigkeit [Abhängigkeit(en): A5.2.1]
 * **[A5.4.3]**: Kombination von Bodenfeuchtigkeitssensor mit LED-Steuerung und automatischer Fenstersteuerung [Abhängigkeit(en): A5.3.1, A5.4.1]
 
 #### Felix Müller:
-* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen 
-* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
-* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
-* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen [Abhängigkeit(en): A3.1.1]
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen [Abhängigkeit(en): A3.1.2]
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI [Abhängigkeit(en): A1.4.1]
+* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI [Abhängigkeit(en): A1.3.2, A1.2.1, A3.1.2]
 * **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste (ALLEINE)
-* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
-* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten
-* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
+* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI [Abhängigkeit(en): A3.3.4]
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten [Abhängigkeit(en): A3.4.4, A1.3.2]
+* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI [Abhängigkeit(en): A3.4.5]
 * **[A5.4.1]**: Servosteuerung des Fenstermotors
 
 ***
