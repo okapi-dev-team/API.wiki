@@ -13,8 +13,8 @@
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI
-* **[A3.4.8]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
-* **[A3.4.9]**: Restriktion der maximal anzeigbaren Protokolleinträge
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
+* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen 
 
 #### Thomas Böke:
@@ -49,9 +49,8 @@
 * **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
 * **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste (ALLEINE)
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
-* **[A3.4.5]**: Protokollausgabe auf der GUI nur für den Master 
-* **[A3.4.7]**: Anzeigen des Protokolls dauerhaft bei gültigen Zugriffsrechten auf der GUI
-* **[A3.4.10]**: Automatische Nutzerrechteaktualisierung an der GUI
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten
+* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
 * **[A5.4.1]**: Servosteuerung des Fenstermotors
 
 ***
@@ -132,12 +131,11 @@
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche [abgeschlossen]
 * **[A3.4.3]**: Übertragung der Benutzerrechte [abgeschlossen]
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI [abgeschlossen]
-* **[A3.4.5]**: Protokollausgabe auf der GUI nur für den Master [abgeschlossen]
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten [abgeschlossen]
 * **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche [abgeschlossen]
-* **[A3.4.7]**: Anzeigen des Protokolls dauerhaft bei gültigen Zugriffsrechten auf der GUI [abgeschlossen]
-* **[A3.4.8]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [in Bearbeitung]
-* **[A3.4.9]**: Restriktion der maximal anzeigbaren Protokolleinträge [in Bearbeitung]
-* **[A3.4.10]**: Automatische Nutzerrechteaktualisierung an der GUI [in Bearbeitung]
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [in Bearbeitung]
+* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [in Bearbeitung]
+* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI [in Bearbeitung]
 
 ### User-Story 4 - [nicht begonnen]
 
