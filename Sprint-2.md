@@ -16,6 +16,7 @@
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [Abhängigkeit(en): A3.4.7]
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen 
+* **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 
 #### Thomas Böke:
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen [Abhängigkeit(en): A3.1.2]
@@ -160,6 +161,7 @@
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki [in Bearbeitung]
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard [in Bearbeitung]
 * **[Aa.5]**: Projektschema weiterentwickeln [in Bearbeitung]
+* **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
