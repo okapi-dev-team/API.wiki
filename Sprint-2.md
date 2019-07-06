@@ -11,7 +11,7 @@
 * **[A1.1.4]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
 * **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
-* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing [Grundlage für gesamte US03]
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern [Abhängigkeit(en): A3.3.5, A3.2.1]
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI [Abhängigkeit(en): A5.4.1]
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
