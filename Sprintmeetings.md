@@ -3,45 +3,54 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
-##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+##### Geplant:
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben 
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
+* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
 ##### Geplant
-* [...]
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.3]**: Auslesen der RFID-Karte
+* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank
 ##### Geplant
-* [...]
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
 ##### Geplant
-* [...]
+* **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduino-Display erstellen
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
 ##### Geplant
-* [...]
+* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -50,27 +59,38 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
+* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+##### Geplant:
+* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
+* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay 
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.5]**: Protokollierung der Anmeldungen
+* **[A1.1.6]**: Neue RFID-Scan-Methode für die Protokollierung
 ##### Aufgetretene Probleme 
-* [...]
+* Mit der aktuellen RFID-Scan-Methode lässt sich die Protokollierung noch nicht realisieren, wir müssen eine neue Scan-Methode verwenden [A1.1.6]
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
+* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
 ##### Geplant
-* [...]
+* **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.3]**: Auslesen der RFID-Karte
+* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 ##### Geplant
-* [...]
+* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
+* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
 ##### Aufgetretene Probleme 
-* [...]
+* Zunächst versucht das Projektschema mit Fritzing zu erstellen, da die Bauteile mit in das Projektschema sollten, dann umgestiegen auf draw.io unter Verwendung von Symbolen zur Repräsentation der Bauteile.
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -97,25 +117,36 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
+* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
+* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.5]**: Protokollierung der Anmeldungen
+* **[A1.1.6]**: Neue RFID-Scan-Methode für die Protokollierung
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* Die neue Scan-Methode und die Protokollierung machen weiterhin Probleme und werden in Sprint 1 voraussichtlich nicht mehr abgeschlossen.
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
+* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
+* **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[A1.1.3]**: Auslesen der RFID-Karte
+* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
+* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
+* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme
