@@ -8,9 +8,9 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
-* **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.6] 
+* **[A1.1.5]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.4]
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing [Grundlage für gesamte US03]
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern [Abhängigkeit(en): A3.3.5, A3.2.1]
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI [Abhängigkeit(en): A5.4.1]
@@ -79,9 +79,9 @@
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen [abgeschlossen]
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen [abgeschlossen]
 * **[A1.1.3]**: Auslesen der RFID-Karte [abgeschlossen]
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode [abgeschlossen]
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [abgeschlossen]
-* **[A1.1.6]**: Protokollierung der Anmeldungen [abgeschlossen]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [abgeschlossen]
+* **[A1.1.5]**: Protokollierung der Anmeldungen [abgeschlossen]
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode [abgeschlossen]
 * **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank [abgeschlossen]
 * **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen [abgeschlossen]
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern [abgeschlossen]
