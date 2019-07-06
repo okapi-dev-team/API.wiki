@@ -11,37 +11,38 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode [??] 
 * **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
-* **[A1.1.6]**: Protokollierung der Anmeldungen (Abhängigkeit(en): A1.1.5)
-* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) (Abhängigkeit(en): A1.1.1) 
-* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay (Abhängigkeit(en): A1.4.2)
+* **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
+* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) [Abhängigkeit(en): A1.1.1] 
+* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay [Abhängigkeit(en): A1.4.2]
 * **[Aa.2]**: Projektbeschreibung Smarthome by okapi
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
+* **[Ae.1]**: E-Mail an Paul Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
 
 #### Thomas Böke:
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
-* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen (Abhängigkeit(en): A1.1.1)
-* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen (Abhängigkeit(en): A1.1.1)
+* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen [Abhängigkeit(en): A1.1.1]
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen [Abhängigkeit(en): A1.1.1]
 * **[A2.1.1]**: Auslesen des Bewegungsmelders
 
 #### Philipp Huhnke:
 * **[A1.1.3]**: Auslesen der RFID-Karte
-* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank (Abhängigkeit(en): A1.1.1, A1.1.3 )
-* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm (Abhängigkeit(en): A2.1.1)
-* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm (Abhängigkeit(en): A2.1.1)
+* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank [Abhängigkeit(en): A1.1.1, A1.1.3]
+* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm [Abhängigkeit(en): A2.1.1]
+* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm [Abhängigkeit(en): A2.1.1]
 * **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 
 #### Sebastian Knoche:
 * **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
 * **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduinodisplay erstellen
-* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage (Abhängigkeit(en): A2.2.1)
-* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage (Abhängigkeit(en): A2.3.1)
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion (Abhängigkeit(en): A2.2.2, A2.3.2,  )
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage [Abhängigkeit(en): A2.2.1]
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage [Abhängigkeit(en): A2.3.1]
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion [Abhängigkeit(en): A1.1.4, A2.2.2, A2.3.2]
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 
 #### Felix Müller:
-* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
+* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern [??]
 * **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 * **[Ab.1]**: Praktische Erprobung des Quellcodes 
@@ -106,10 +107,11 @@
 ### Dokumentation - GitHub - [in Bearbeitung]
 
 * **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
-* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
-* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
-* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
-* **[Aa.5]**: Projektschema erstellen und weiterentwickeln
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi [abgeschlossen]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki [in Bearbeitung]
+* **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben [in Bearbeitung]
+* **[Aa.5]**: Projektschema erstellen und weiterentwickeln [in Bearbeitung]
+* **[Ae.1]**: E-Mail an Paul Frost mit Rückfragen bezüglich der Userstories/Zielkriterien [warten auf Rückmeldung]
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
