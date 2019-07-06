@@ -206,10 +206,10 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
-* **[Aa.5]**: Projektschema weiterentwickeln
 ##### Geplant
-* **[A3.4.3]**: Übertragung der Benutzerrechte
+* **[Aa.5]**: Projektschema weiterentwickeln* 
 ##### Aufgetretene Probleme
 * /
 
@@ -256,9 +256,11 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln* 
 ##### Geplant
-* [...]
+* **[A3.4.3]**: Übertragung der Benutzerrechte
 ##### Aufgetretene Probleme
 * [...]
 
@@ -306,9 +308,12 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln 
+* **[A3.4.3]**: Übertragung der Benutzerrechte
 ##### Geplant
-* [...]
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
 ##### Aufgetretene Probleme
 * [...]
 
@@ -360,9 +365,14 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln 
+* **[A3.4.3]**: Übertragung der Benutzerrechte
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
 ##### Geplant
-* [...]
+* **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
 ##### Aufgetretene Probleme
 * [...]
 
@@ -414,11 +424,16 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln 
+* **[A3.4.3]**: Übertragung der Benutzerrechte
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
+* **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage
 ##### Geplant
-* [...]
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
 ##### Aufgetretene Probleme
-* [...]
+* A3.1.5 nicht mehr geschafft
 
 ### Sebastian Knoche:
 ##### Bearbeitet
