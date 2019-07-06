@@ -102,7 +102,7 @@
 
 ### Dokumentation - GitHub - [in Bearbeitung]
 
-* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
+* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen [abgeschlossen]
 * **[Aa.2]**: Projektbeschreibung Smarthome by okapi [abgeschlossen]
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki [in Bearbeitung]
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben [in Bearbeitung]
