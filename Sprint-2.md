@@ -75,19 +75,19 @@
 * **[Z.1.4]:** [abgeschlossen] (49ea0980393f53f542e82da78edb4323826d12f0)
 
 #### Aufgaben
-* **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
-* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
-* **[A1.1.3]**: Auslesen der RFID-Karte
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
-* **[A1.1.6]**: Protokollierung der Anmeldungen 
-* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank (Abhängigkeiten: A1.1.0)
-* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
-* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
-* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) 
-* **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
-* **[A1.4.2]**: Uhrzeit-/Datum-Ausgabe auf Arduinodisplay
-* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
+* **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen [abgeschlossen]
+* **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen [abgeschlossen]
+* **[A1.1.3]**: Auslesen der RFID-Karte [abgeschlossen]
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode [abgeschlossen]
+* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [abgeschlossen]
+* **[A1.1.6]**: Protokollierung der Anmeldungen [abgeschlossen]
+* **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank [abgeschlossen]
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen [abgeschlossen]
+* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern [abgeschlossen]
+* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) [abgeschlossen]
+* **[A1.4.1]**: Real-Time-Clock (RTC) auslesen [abgeschlossen]
+* **[A1.4.2]**: Uhrzeit-/Datum-Ausgabe auf Arduinodisplay [abgeschlossen]
+* **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay [abgeschlossen]
 
 ### User-Story 2 - [abgeschlossen]
 #### Zielkriterien
@@ -97,13 +97,13 @@
 * **[Z.2.4.]:** [abgeschlossen] (45bc1b1ec2359d81f93913a559d3527f0f854af6)
 
 #### Aufgaben
-* **[A2.1.1]**: Auslesen des Bewegungsmelders
-* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
-* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
-* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
-* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
-* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+* **[A2.1.1]**: Auslesen des Bewegungsmelders [abgeschlossen]
+* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm [abgeschlossen]
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage [abgeschlossen]
+* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm [abgeschlossen]
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage [abgeschlossen]
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion [abgeschlossen]
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage [abgeschlossen]
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
