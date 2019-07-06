@@ -193,7 +193,6 @@
 ##### Geplant
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
-* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
 * /
 
@@ -244,7 +243,6 @@
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 ##### Geplant
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
-* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
 * Keine Rückmeldung auf E-Mail
 
@@ -290,8 +288,8 @@
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
 * **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
-##### Geplant
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
+##### Geplant
 * **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
 * /
@@ -344,6 +342,7 @@
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 ##### Aufgetretene Probleme
+* /
 
 
 ### Thomas Böke:
@@ -385,8 +384,12 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
+* **[A1.1.5]**: Protokollierung der Anmeldungen
+* **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen
 ##### Geplant
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 ##### Aufgetretene Probleme
