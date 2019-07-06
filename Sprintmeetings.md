@@ -94,21 +94,23 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduinodisplay erstellen
 ##### Geplant
-* [...]
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
 ##### Geplant
-* [...]
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
 ##### Aufgetretene Probleme 
-* [...]
-
-## [...]
+* /
 
 ***
 
