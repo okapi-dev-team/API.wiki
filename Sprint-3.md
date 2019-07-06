@@ -1,11 +1,9 @@
 # Sprintplanung (27.06.2019)
 
-> Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
-> abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
-> werden kann.
-> 
-> **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
-
+> Die unten aufgeführten Aufgaben folgen dem Schema: 
+> A`Userstory`.`Zielkriterium`.`Aufgabennummer` . 
+> Aufgaben bezüglich der Dokumentation folgen dem Schema: 
+> A`Kleinbuchstabe`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
