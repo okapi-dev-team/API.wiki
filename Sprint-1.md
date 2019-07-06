@@ -8,9 +8,8 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode  
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
-* **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.3] 
+* **[A1.1.5]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.4]
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) [Abhängigkeit(en): A1.1.1] 
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay [Abhängigkeit(en): A1.4.2]
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
@@ -66,9 +65,8 @@
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen [abgeschlossen]
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen [abgeschlossen]
 * **[A1.1.3]**: Auslesen der RFID-Karte [abgeschlossen]
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode [in Bearbeitung]
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [in Bearbeitung]
-* **[A1.1.6]**: Protokollierung der Anmeldungen [in Bearbeitung]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [in Bearbeitung]
+* **[A1.1.5]**: Protokollierung der Anmeldungen [in Bearbeitung]
 * **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank [abgeschlossen]
 * **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen [abgeschlossen] 
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern [abgeschlossen]
