@@ -11,6 +11,9 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode 
+* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.6]**: Protokollierung der Anmeldungen 
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) 
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
 * **[Aa.2]**: Projektbeschreibung Smarthome by okapi
@@ -34,6 +37,8 @@
 * **[A1.4.2]**: Uhrzeit-/Datum-Ausgabe auf Arduinodisplay
 * **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
 * **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 
 #### Felix Müller:
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
