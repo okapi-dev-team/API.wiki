@@ -1,7 +1,9 @@
 # Sprintplanung (23.05.2019)
 
-> Die unten aufgeführten Aufgaben folgen dem Schema: A`Userstory`.`Zielkriterium`.`Aufgabennummer`
-> Augaben bezüglich der Dokumentation folgen dem Schema: A`Kleinbuchstabe`.`Aufgabennummer`
+> Die unten aufgeführten Aufgaben folgen dem Schema: 
+> A`Userstory`.`Zielkriterium`.`Aufgabennummer`
+> Aufgaben bezüglich der Dokumentation folgen dem Schema: 
+> A`Kleinbuchstabe`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
