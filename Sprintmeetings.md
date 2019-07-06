@@ -132,6 +132,7 @@
 * **[A1.1.6]**: Neue RFID-Scan-Methode für die Protokollierung
 ##### Aufgetretene Probleme
 * Die neue Scan-Methode und die Protokollierung machen weiterhin Probleme und werden in Sprint 1 voraussichtlich nicht mehr abgeschlossen.
+* Keine Rückmeldung auf E-Mail erhalten.
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -182,50 +183,54 @@
 
 ***
 
-# 4. Sprintmeeting (06.06.2019) - Sprint 1
+# 4. Sprintmeeting (06.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
+* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 ##### Geplant
-* [...]
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
+* **[Aa.5]**: Projektschema weiterentwickeln
 ##### Geplant
-* [...]
+* **[A3.4.3]**: Übertragung der Benutzerrechte
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 ##### Geplant
-* [...]
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen
 ##### Geplant
-* [...]
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
