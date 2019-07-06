@@ -15,7 +15,7 @@
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay [Abhängigkeit(en): A1.4.2]
 * **[Aa.2]**: Projektbeschreibung Smarthome by okapi
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
-* **[Ae.1]**: E-Mail an Paul Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
 
 #### Thomas Böke:
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
@@ -108,7 +108,7 @@
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki [in Bearbeitung]
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben [in Bearbeitung]
 * **[Aa.5]**: Projektschema erstellen und weiterentwickeln [in Bearbeitung]
-* **[Ae.1]**: E-Mail an Paul Frost mit Rückfragen bezüglich der Userstories/Zielkriterien [warten auf Rückmeldung]
+* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien [warten auf Rückmeldung]
 
 ## Retrospektive
 [Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
