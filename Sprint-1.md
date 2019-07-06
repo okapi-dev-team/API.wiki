@@ -11,7 +11,7 @@
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
-* **[A1.1.4]**: Einbinden neue RFID-Scan Methode [??] 
+* **[A1.1.4]**: Einbinden neue RFID-Scan Methode  
 * **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
 * **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) [Abhängigkeit(en): A1.1.1] 
