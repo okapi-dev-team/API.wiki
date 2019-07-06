@@ -35,7 +35,7 @@
 * **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage [Abhängigkeit(en): A2.2.1]
 * **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage [Abhängigkeit(en): A2.3.1]
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion [Abhängigkeit(en): A1.1.4, A2.2.2, A2.3.2]
-* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 
 #### Felix Müller:
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
