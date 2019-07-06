@@ -239,13 +239,14 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
+* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* Keine Rückmeldung auf E-Mail
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -286,13 +287,14 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
+* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -333,13 +335,16 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
+* **[A1.1.6]**: Einbinden neue RFID-Scan Methode
+* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
+* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -383,10 +388,9 @@
 * [A.1.1.1]
 * [A.1.1.2]
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* Sortierung der Tabelleneinträge nicht mehr komplett zum Sprintabschluss beendet.
 
 ### Thomas Böke:
 ##### Bearbeitet
