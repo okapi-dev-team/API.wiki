@@ -201,7 +201,6 @@
 * **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 ##### Geplant
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
-* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Aufgetretene Probleme
 * /
 
@@ -248,9 +247,10 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 ##### Geplant
-* [...]
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Aufgetretene Probleme
 * [...]
 
@@ -296,9 +296,11 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Geplant
-* [...]
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02 
 ##### Aufgetretene Probleme
 * [...]
 
@@ -347,9 +349,12 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
 ##### Geplant
-* [...]
+* **[A5.1.1]**: Auslesen des Sensors für die Temperatur und die Luftfeuchtigkeit 
 ##### Aufgetretene Probleme
 * [...]
 
@@ -397,9 +402,13 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
+* **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
+* **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
+* **[A5.1.1]**: Auslesen des Sensors für die Temperatur und die Luftfeuchtigkeit 
 ##### Geplant
-* [...]
+* Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme
 * [...]
 
