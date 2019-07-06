@@ -6,6 +6,7 @@
 * **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
 ##### Geplant:
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben 
+* **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
 * **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
@@ -16,7 +17,7 @@
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
 ##### Geplant
-* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
+* **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Aufgetretene Probleme
 * /
 
@@ -61,8 +62,8 @@
 ##### Bearbeitet
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
 * **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
-##### Geplant:
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
+##### Geplant:
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay 
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
 * **[A1.1.5]**: Protokollierung der Anmeldungen
@@ -74,9 +75,9 @@
 ##### Bearbeitet
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
-* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
-##### Geplant
 * **[A2.1.1]**: Auslesen des Bewegungsmelders
+##### Geplant
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen
 ##### Aufgetretene Probleme 
 * /
 
@@ -94,7 +95,8 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduinodisplay erstellen
+* **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
+* **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduino-Display erstellen
 ##### Geplant
 * **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
 * **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
