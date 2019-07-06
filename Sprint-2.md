@@ -8,8 +8,8 @@
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
 * **[A1.1.4]**: Einbinden neue RFID-Scan Methode
-* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
-* **[A1.1.6]**: Protokollierung der Anmeldungen 
+* **[A1.1.5]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen [Abhängigkeit(en): A1.1.4] 
+* **[A1.1.6]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.5]
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI
@@ -34,7 +34,7 @@
 * **[Aa.5]**: Projektschema weiterentwickeln
 
 #### Sebastian Knoche:
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion [Abhängigkeit(en): A1.1.4, A2.2.2, A2.3.2]
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
