@@ -137,7 +137,7 @@
 * **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen 
 * **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Geplant
-* [...]
+* Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme
 * /
 
@@ -150,25 +150,32 @@
 * **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
 * **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
 ##### Geplant
-* [...]
+* Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
+* **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduinodisplay erstellen
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
 ##### Geplant
-* [...]
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion 
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
-* [...]
+* Protokollierung der Alarmauslösezeitpunkte funktioniert noch nicht, damit wird Userstory 2 in Sprint 1 nicht abgeschlossen.
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
+* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen 
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Geplant
-* [...]
+* Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme 
-* [...]
+* Die Protokollierung der Auslösezeitpunkte der Alarmanlage und die Anmeldung mittels RFID-Karte, konnte aufgrund der nicht abgeschlossenen Aufgaben nicht getestet werden.
 
 ***
 
