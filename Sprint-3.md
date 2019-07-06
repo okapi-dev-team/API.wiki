@@ -4,6 +4,7 @@
 > A`Userstory`.`Zielkriterium`.`Aufgabennummer` . 
 > Aufgaben bezüglich der Dokumentation folgen dem Schema: 
 > A`Kleinbuchstabe`.`Aufgabennummer`
+> Bei den Abhängigkeiten der Aufgaben werden vorangehende Abhängigkeiten von anderen Aufgaben nicht mehr mit aufgeführt
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
