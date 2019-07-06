@@ -17,7 +17,7 @@
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [Abhängigkeit(en): A3.4.7]
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen 
-* **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 
 #### Thomas Böke:
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen [Abhängigkeit(en): A3.1.2]
@@ -30,8 +30,9 @@
 #### Philipp Huhnke:
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI [Abhängigkeit(en): A3.1.4, A5.1.1, A5.2.1]
 * **[A3.4.3]**: Übertragung der Benutzerrechte [Abhängigkeit(en): A1.3.2]
-* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche [Abhängigkeit(en): US02, A3.4.5 ]
+* **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche [Abhängigkeit(en): US02, A3.4.5]
 * **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage [Abhängigkeit(en): A5.4.1, A2.2.2]
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
 * **[Aa.5]**: Projektschema weiterentwickeln
 
