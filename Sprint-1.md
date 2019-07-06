@@ -1,8 +1,7 @@
 # Sprintplanung (23.05.2019)
 
 > Die unten aufgeführten Aufgaben folgen dem Schema: 
-> 
-> **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
+> A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
 #### Till Borcherding:
