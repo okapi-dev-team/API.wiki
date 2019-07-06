@@ -108,6 +108,7 @@
 ### Felix Müller:
 ##### Bearbeitet
 * **[A1.3.1]**: Ansteuerung des Arduino Displays mit den Tastern
+* **[Aa.1]**: Wiki in der Repository nach den Templates und den API-Vorlesungs-Folien erstellen, besprochene User-Stories mit den Zielkriterien hinzufügen
 ##### Geplant
 * **[Ab.1]**: Praktische Erprobung des Quellcodes 
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
