@@ -88,7 +88,13 @@
 * **[Z.2.4.]:** [abgeschlossen] (45bc1b1ec2359d81f93913a559d3527f0f854af6)
 
 #### Aufgaben
-
+* **[A2.1.1]**: Auslesen des Bewegungsmelders
+* **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm
+* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
+* **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm
+* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 
 ### User-Story 3 - [in Bearbeitung]
 #### Zielkriterien
