@@ -209,7 +209,7 @@
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
 ##### Geplant
-* **[Aa.5]**: Projektschema weiterentwickeln* 
+* **[Aa.5]**: Projektschema weiterentwickeln
 ##### Aufgetretene Probleme
 * /
 
