@@ -3,8 +3,9 @@
 #### Lfd. Nr.:           1
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:         Philipp, Huhnke
-#### Fehlerbeschreibung: [Was passiert wann?]
-#### Reproduktion:       [Wie ist es genau passiert?]
+#### Fehlerbeschreibung: Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung noch vorhanden
+#### Reproduktion:       Öffnen des Programms,
+dfedfe
 #### System:             macOS 10.14.5
 #### Mögliche Lösung:    [blabla]
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
@@ -71,4 +72,3 @@
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
-
