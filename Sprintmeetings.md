@@ -406,7 +406,7 @@
 * **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
 * **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste
 ##### Geplant
-* [...]
+* **[A5.4.1]**: Servosteuerung des Fenstermotors
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -466,11 +466,17 @@
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten
+* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
+* **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste
+* **[A5.4.1]**: Servosteuerung des Fenstermotors
 ##### Geplant
-* [...]
+* Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -479,19 +485,22 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
+* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge 
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern 
+* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
+* **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 ##### Aufgetretene Probleme
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* **[Aa.5]**: Projektschema weiterentwickeln
 ##### Geplant
-* [...]
+* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
+* **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
+* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Aufgetretene Probleme
 * [...]
 
@@ -505,17 +514,21 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
+* **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
 ##### Geplant
-* [...]
+* **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
+* **[A4.3.1]**: Helligkeit über Fotodiode messen
 ##### Aufgetretene Probleme 
 * [...]
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
+* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
 ##### Geplant
-* [...]
+* **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
+* **[Ac.1]**: Schaltplan bei Fritzing erstellen
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -525,7 +538,11 @@
 ## Anwesende Gruppenmitglieder 
 ### Till Borcherding:
 ##### Bearbeitet
-* [...]
+* **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
+* **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge 
+* **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern 
+* **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
+* **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme 
@@ -549,7 +566,10 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
+* **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
+* **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
+* **[A4.3.1]**: Helligkeit über Fotodiode messen
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme 
@@ -557,7 +577,10 @@
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
+* **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
+* **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
+* **[Ac.1]**: Schaltplan bei Fritzing erstellen
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme 
