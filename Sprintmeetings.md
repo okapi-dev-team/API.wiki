@@ -266,11 +266,10 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Geplant
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+???????????????
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -325,8 +324,8 @@
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 ##### Geplant
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Aufgetretene Probleme 
 * [...]
