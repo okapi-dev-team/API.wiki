@@ -382,6 +382,8 @@
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Geplant
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
+* **[A5.3.1]**: Einschalten einer LED bei Wertunterschreitung für Bodenfeuchtigkeit
+* **[A5.4.3]**: Kombination von Bodenfeuchtigkeitssensor mit LED-Steuerung und automatischer Fenstersteuerung
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -446,6 +448,8 @@
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
+* **[A5.3.1]**: Einschalten einer LED bei Wertunterschreitung für Bodenfeuchtigkeit
+* **[A5.4.3]**: Kombination von Bodenfeuchtigkeitssensor mit LED-Steuerung und automatischer Fenstersteuerung
 ##### Geplant
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 ##### Aufgetretene Probleme 
