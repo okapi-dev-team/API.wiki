@@ -548,7 +548,9 @@
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 ##### Geplant
-* [...]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -559,7 +561,9 @@
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 ##### Geplant
-* [...]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme
 * [...]
 
@@ -571,7 +575,9 @@
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Geplant
-* [...]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme
 * [...]
 
@@ -582,7 +588,9 @@
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
 ##### Geplant
-* [...]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -593,6 +601,8 @@
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
 * **[Ac.1]**: Schaltplan bei Fritzing erstellen
 ##### Geplant
-* [...]
+* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Aa.6]**: Funktionsdokumentation schreiben 
+* **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme 
 * [...]
