@@ -500,7 +500,7 @@
 ##### Geplant
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
-* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
+* **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 ##### Aufgetretene Probleme
 * [...]
 
@@ -508,7 +508,7 @@
 ##### Bearbeitet
 * [...]
 ##### Geplant
-* [...]
+* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Aufgetretene Probleme
 * [...]
 
