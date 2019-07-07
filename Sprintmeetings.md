@@ -1,4 +1,4 @@
-# 1. Sprintmeeting (25.05.2019) - Sprint 1
+# 1. Sprintmeeting (30.05.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
@@ -55,7 +55,7 @@
 
 ***
 
-# 2. Sprintmeeting (30.05.2019) - Sprint 1
+# 2. Sprintmeeting (02.06.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
@@ -117,7 +117,7 @@
 
 ***
 
-# 3. Sprintmeeting (03.06.2019) - Sprint 1
+# 3. Sprintmeeting (06.06.2019) - Sprint 1
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
@@ -168,7 +168,7 @@
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion 
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
-* Protokollierung der Alarmauslösezeitpunkte funktioniert noch nicht, damit wird Userstory 2 in Sprint 1 nicht abgeschlossen.
+* Die Protokollierung der Alarmauslösezeitpunkte funktioniert noch nicht, damit wird Userstory 2 in Sprint 1 voraussichtlich nicht mehr abgeschlossen.
 
 ### Felix Müller:
 ##### Bearbeitet
