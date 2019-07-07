@@ -8,9 +8,9 @@ Philipp Huhnke
 #### Fehlerbeschreibung: 
 Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung noch vorhanden
 #### Reproduktion:       
-#### Start des Programms (Arduino + Processing),
-#### Anmeldung eines Benutzers mittels RFID-Karte,
-Abmeldung des Benutzers über die GUI,
+Start des Programms (Arduino + Processing) ,<br>
+Anmeldung eines Benutzers mittels RFID-Karte, <br>
+Abmeldung des Benutzers über die GUI, <br>
 Bewegung des Cursors über das Gebiet der Buttons für die Fenstersteuerung
 #### System:             
 macOS 10.14.5
