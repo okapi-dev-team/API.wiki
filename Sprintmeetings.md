@@ -183,7 +183,7 @@
 
 ***
 
-# 4. Sprintmeeting (06.06.2019) - Sprint 2
+# 4. Sprintmeeting (12.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
@@ -232,7 +232,7 @@
 
 ***
 
-# 5. Sprintmeeting (10.06.2019) - Sprint 2
+# 5. Sprintmeeting (16.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
@@ -286,7 +286,7 @@
 
 ***
 
-# 6. Sprintmeeting (17.06.2019) - Sprint 2
+# 6. Sprintmeeting (19.06.2019) - Sprint 2
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
