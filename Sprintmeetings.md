@@ -7,8 +7,6 @@
 ##### Geplant:
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben 
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
-* **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
-* **[A1.1.5]**: Protokollierung der Anmeldungen
 ##### Aufgetretene Probleme
 * /
 
