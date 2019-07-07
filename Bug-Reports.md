@@ -1,11 +1,11 @@
-## 1. Bug-Report ([Vorname, Nachname])
+## 1. Bug-Report (Philipp, Huhnke)
 
-#### Lfd. Nr.:           [Nummer]
+#### Lfd. Nr.:           1
 #### Revision:           [Revisionsnr.]
-#### Bearbeiter:         [Vorname Nachname]
+#### Bearbeiter:         Philipp, Huhnke
 #### Fehlerbeschreibung: [Was passiert wann?]
 #### Reproduktion:       [Wie ist es genau passiert?]
-#### System:             [z.B. Linux?]
+#### System:             macOS 10.14.5
 #### Mögliche Lösung:    [blabla]
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
