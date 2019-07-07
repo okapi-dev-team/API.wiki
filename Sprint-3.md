@@ -33,6 +33,7 @@
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle [Abhängigkeit(en): A4.1.1, A4.1.2]
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 
 #### Felix Müller:
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI [Abhängigkeit(en): A3.3.4]
