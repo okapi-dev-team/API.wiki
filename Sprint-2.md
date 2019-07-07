@@ -140,6 +140,7 @@
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [in Bearbeitung]
 * **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI [in Bearbeitung]
 
+
 ### User-Story 4 - [nicht begonnen]
 
 ### User-Story 5 - [in Bearbeitung]
