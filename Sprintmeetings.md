@@ -487,10 +487,11 @@
 ##### Bearbeitet
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge 
-##### Geplant
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern 
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
+##### Geplant
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
+* **[Aa.9]**:Libaries für Commit zusammenstellen
 ##### Aufgetretene Probleme
 * /
 
