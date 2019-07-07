@@ -36,10 +36,6 @@
 * **[A1.4.1]**: Real-Time-Clock (RTC) auslesen 
 ##### Geplant
 * **[A1.4.2]**: Code für Uhrzeit-/Datum-Ausgabe auf Arduino-Display erstellen
-* **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
-* **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
-* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
 * /
 
@@ -100,8 +96,6 @@
 ##### Geplant
 * **[A2.2.2]**: Taster zum Ausschalten der Sirene bei ausgelöster Alarmanlage
 * **[A2.3.2]**: Taster zum Ausschalten der LED bei ausgelöster Alarmanlage
-* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
-* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage hinzufügen
 ##### Aufgetretene Probleme 
 * /
 
