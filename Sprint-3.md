@@ -131,4 +131,7 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen [abgeschlossen]
 
 ## Retrospektive
-[Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
+Für den dritten Sprint lässt sich retrospektiv festhalten, dass sowohl Userstory 3, als auch Userstory 4, abgeschlossen und dem entsprechend erfolgreich bearbeitet werden konnten. <br>
+Aufgrund des bewusst kurz gewählten Zeitraums für den letzten Sprint, konnten wir die organisierte Struktur aus dem zweiten Sprint nicht mehr einhalten. Für das Programmieren haben wir uns mit der gesamten Gruppe getroffen, sodass auftretende Probleme schnell gelöst und Aufgaben effizient bearbeitet werden konnten. <br>
+Nicht alle Aufgaben der Dokumentation konnten im dritten Sprint vollständig abgeschlossen werden, sodass diese im Anschluss fertiggestellt werden müssen. <br>
+Für das gesamt Projekt lässt sich rückblickend sagen, dass wir es geschafft haben ein funktionierendes Programm zur Homesteuerung zu entwickeln. Die uns beim Testen aufgefallenen Bugs konnten von uns gelöst werden.
