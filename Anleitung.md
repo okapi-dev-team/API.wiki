@@ -1,6 +1,6 @@
 # Anleitung 
 
-                                    
+![](https://github.com/okapi-dev-team/API/blob/master/API_Steckplatine.png)
 
 Okapi ist eine Homesteuerung mit der es möglich ist, ausgewählte Funktionen eines Hauses zentral zu verwalten. Sie lässt sich in zwei Hauptbestandteile aufteilen, eine Alarmanlagenfunktion und eine graphische Oberfläche (GUI), über welche verschiedene Funktionen des Hauses gesteuert und unterschiedliche Sensorwerte ausgegeben werden können.
 Die Anmeldung erfolgt mittels einer RFID-Chipkarte. Zunächst hält der Nutzer eine RFID-Karte vor das Lesegerät. Dabei wird die Nummer der Chipkarte mit den in einer Datenbank hinterlegten Nummern abgeglichen und geprüft, ob es sich um eine “Masterkarte”, eine “Kinderkarte” oder eine nicht zugriffsberechtigte Karte handelt. Eine Masterkarte besitzt alle Zugriffsrechte und kann sowohl die Alarmanlage deaktivieren, als auch die protokollierten Daten bezüglich der Anmeldezeitpunkte und der Auslösezeitpunkte der Alarmanlage einsehen, eine Kinderkarte kann dies nicht. 
