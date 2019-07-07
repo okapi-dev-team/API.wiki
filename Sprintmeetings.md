@@ -474,7 +474,7 @@
 
 ***
 
-# 9. Sprintmeeting (02.07.2019) - Sprint 3
+# 9. Sprintmeeting (30.06.2019) - Sprint 3
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
