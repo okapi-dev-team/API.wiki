@@ -17,7 +17,6 @@
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [Abhängigkeit(en): A3.4.7]
 * **[A5.2.1]**: Bodenfeuchtigkeitssensor auslesen 
-* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 
 #### Thomas Böke:
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen [Abhängigkeit(en): A3.1.2]
