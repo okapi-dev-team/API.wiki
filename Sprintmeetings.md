@@ -217,7 +217,8 @@
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 ##### Geplant
-* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+???????????
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Aufgetretene Probleme 
 * /
 
@@ -258,7 +259,7 @@
 ##### Bearbeitet
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki
 * **[Aa.4]**: Aktualisierung der Aufgaben auf dem GloBoard 
-* **[Aa.5]**: Projektschema weiterentwickeln* 
+* **[Aa.5]**: Projektschema weiterentwickeln 
 ##### Geplant
 * **[A3.4.3]**: Übertragung der Benutzerrechte
 ##### Aufgetretene Probleme
@@ -269,7 +270,7 @@
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Geplant
-???????????????
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -479,7 +480,7 @@
 
 ***
 
-# 9. Sprintmeeting (01.07.2019) - Sprint 3
+# 9. Sprintmeeting (02.07.2019) - Sprint 3
 ## Anwesende Gruppenmitglieder 
 
 ### Till Borcherding:
