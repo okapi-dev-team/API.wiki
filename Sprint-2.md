@@ -166,4 +166,6 @@
 * **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 
 ## Retrospektive
-[Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
+Zusammenfassend lässt sich über den Sprint 2 sagen, dass mit der erhöhten Anzahl an Terminen zum Pushen der bearbeiteten Aufgaben, eine deutlich organsiertere Struktur im Verlauf des Sprints erreicht werden konnte. <br>
+Da wir zusätzlich noch die Aufgaben der Protokollierung auf Userstory 1 und Userstory 2 in diesem Sprint mit bearbeiten mussten und wir den Umfang dieser Aufgaben falsch eingeschätzt haben, sind aus Userstory 3 viele Teilaufgaben übrig geblieben. Es war zu erwarten, dass die Userstory 3 auf Grund ihrer Abhängigkeit von Userstory 4 nicht abgeschlossen werden konnte. Dies liegt daran, dass für die grafische Oberfläche (GUI) einzelne Teilaufgaben aus dieser Userstory benötigt werden. <br>
+Die Userstory 5 konnte wie geplant erfolgreich bearbeitet und abgeschlossen werden.
