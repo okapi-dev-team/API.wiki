@@ -19,14 +19,14 @@
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot [Abhängigkeit(en): A3.1.3, A3.3.5]
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte [Abhängigkeit(en): A4.1.3, A4.2.1, A4.3.1, A4.4.1]
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 [Abhängigkeit(en): A3.4.9, A4.4.2]
-* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
+* **[Aa.8]**: Anleitung schreiben
 
 #### Philipp Huhnke:
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI [Abhängigkeit(en): A3.1.4, A5.1.1, A5.2.1]
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
-* **[Aa.8]**: Anleitung schreiben
+* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
 
 #### Sebastian Knoche:
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
