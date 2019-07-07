@@ -208,7 +208,7 @@
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 ##### Geplant
-???????????
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 * **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Aufgetretene Probleme 
 * /
