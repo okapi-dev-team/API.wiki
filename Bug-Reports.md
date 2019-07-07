@@ -4,7 +4,7 @@
 1
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:        
-Philipp, Huhnke
+Philipp Huhnke
 #### Fehlerbeschreibung: 
 Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung noch vorhanden
 #### Reproduktion:       
@@ -22,13 +22,13 @@ macOS 10.14.5
 ***
 
 
-## 2. Bug-Report (Till, Borcherding)
+## 2. Bug-Report (Till Borcherding)
 
 #### Lfd. Nr.:           
 2
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:         
-Till, Borcherding
+Till Borcherding
 #### Fehlerbeschreibung: 
 Fenstertaster Funktion verändert und Servo für Fenstersteuerung hinzugefügt 
 #### Reproduktion:       
@@ -43,16 +43,15 @@ macOS 10.14.5
 
 ***
 
-## 3. Bug-Report (Thomas, Böke)
+## 3. Bug-Report (Thomas Böke)
 
 #### Lfd. Nr.:           
 3
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:         
-Thomas, Böke
+Thomas Böke
 #### Fehlerbeschreibung: 
-Absturz des Programms durch das Auslesen von fehlerhaften Messwerten des DHT22 Sensors
-Einbinden neue DHT Bibliothek und Fenstersteuerung/Bodenfeuchtigkeitskontrolle von US05 einbinden 
+Programmfreeze (Processing) durch das Auslesen von fehlerhaften Messwerten des DHT22 Sensors
 #### Reproduktion:       
 Start des Programms (Arduino + Processing),
 Automatisches Auslesen der Temperatur und Luftfeuchtigkeit über den DHT22 Sensors,
@@ -68,36 +67,46 @@ Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entsprich
 
 ***
 
-## 4. Bug-Report (Sebastian, Knoche)
+## 4. Bug-Report (Sebastian Knoche)
 
 #### Lfd. Nr.:           
 4
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:         
-Sebastian, Knoche
-#### Fehlerbeschreibung: [Was passiert wann?]
-#### Reproduktion:       [Wie ist es genau passiert?]
+Sebastian Knoche
+#### Fehlerbeschreibung: 
+Gleichzeitige Erfüllung der Zeitschaltuhr (Bedingung für das Runterfahren ist erfüllt) und des Dämmerungsschalters  (Bedingung für das Hochfahren ist erfüllt) führen durch die ODER-Verknüpfung zu einer endlosen Schleife des Schrittmotors
+Modus für Jalousiesteuerung (Dämmerungsschalter oder Zeitschalter) 
+#### Reproduktion:       
+Start des Programms (Arduino + Processing),
+Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird,
+Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird,
+Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
 #### System:             
 macOS 10.14.5
-#### Mögliche Lösung:    [blabla]
+#### Mögliche Lösung:    
+Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter.
+Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
 ***
 
-## 5. Bug-Report (Felix, Müller)
+## 5. Bug-Report (Felix Müller)
 
 #### Lfd. Nr.:           
 5
 #### Revision:           [Revisionsnr.]
 #### Bearbeiter:         
-Felix, Müller
-#### Fehlerbeschreibung: [Was passiert wann?]
+Felix Müller
+#### Fehlerbeschreibung: 
+Oder Verknüpfung von Sensorwerten und manueller Eingabe führt trotz negativer manueller Eingabe zum Öffnen des Fensters
 #### Reproduktion:       [Wie ist es genau passiert?]
 #### System:             
 macOS 10.14.5
-#### Mögliche Lösung:    [blabla]
+#### Mögliche Lösung:    
+Deaktivierung der manuellen GUI Taster für Fenstersteuerung bei aktivierter Alarmanlage 
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
