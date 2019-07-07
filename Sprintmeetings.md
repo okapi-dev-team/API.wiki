@@ -496,7 +496,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[Aa.5]**: Projektschema weiterentwickeln
+* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
 ##### Geplant
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
