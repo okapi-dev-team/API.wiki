@@ -76,12 +76,12 @@ Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entsprich
 #### Bearbeiter:         
 Sebastian Knoche
 #### Fehlerbeschreibung: 
-Gleichzeitige Erfüllung der Zeitschaltuhr (Bedingung für das Runterfahren ist erfüllt) und des Dämmerungsschalters  (Bedingung für das Hochfahren ist erfüllt) führen durch die ODER-Verknüpfung zu einer endlosen Schleife des Schrittmotors
-Modus für Jalousiesteuerung (Dämmerungsschalter oder Zeitschalter) 
+ODER-Verknüpfung von Zeitschaltuhr und Dämmerungsschalter führt bei eingeschalteter Alarmanlage zu einer endlosen Schleife des Schrittmotors (abwechselndes Schließen/Öffnen)
 #### Reproduktion:       
 Start des Programms (Arduino + Processing), <br>
 Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird, <br>
 Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird, <br>
+Alarmanlage einschalten, <br>
 Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
 #### System:             
 macOS 10.14.5
@@ -102,12 +102,17 @@ Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
 #### Bearbeiter:         
 Felix Müller
 #### Fehlerbeschreibung: 
-Oder Verknüpfung von Sensorwerten und manueller Eingabe führt trotz negativer manueller Eingabe zum Öffnen des Fensters
-#### Reproduktion:       [Wie ist es genau passiert?]
+ODER-Verknüpfung der DHT Sensorwerte und der manuellen Eingabe über die GUI führt bei eingeschalteter Alarmanlage trotz manuellem Schließen des Fensters über die GUI zum Öffnen des Fensters
+#### Reproduktion:       
+Start des Programms (Arduino + Processing), <br>
+DHT Sensor so einstellen, dass sich das Fenster öffnet, <br>
+Alarmanlage einschalten, <br>
+Fenster manuell über die GUI schließen
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Deaktivierung der manuellen GUI Taster für Fenstersteuerung bei aktivierter Alarmanlage 
+Manuelle Fenstersteuerung über die GUI ist nur noch bei ausgeschalteter Alarmanlage möglich. <br>
+Bei eingeschalteter Alarmanlage wird das Fenster automatisch in Abhängigkeit der Sensorwerte gesteuert.
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
