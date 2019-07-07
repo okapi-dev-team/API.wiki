@@ -8,8 +8,8 @@ Philipp Huhnke
 #### Fehlerbeschreibung: 
 Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung noch vorhanden
 #### Reproduktion:       
-Start des Programms (Arduino + Processing),
-Anmeldung eines Benutzers mittels RFID-Karte,
+#### Start des Programms (Arduino + Processing),
+#### Anmeldung eines Benutzers mittels RFID-Karte,
 Abmeldung des Benutzers über die GUI,
 Bewegung des Cursors über das Gebiet der Buttons für die Fenstersteuerung
 #### System:             
