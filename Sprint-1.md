@@ -12,7 +12,6 @@
 * **[A1.1.5]**: Protokollierung der Anmeldungen [Abhängigkeit(en): A1.1.4]
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master) [Abhängigkeit(en): A1.1.1] 
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay [Abhängigkeit(en): A1.4.2]
-* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
 * **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
 
@@ -27,6 +26,7 @@
 * **[A1.2.1]**: Erkennen der Nutzer durch Abgleich mit Datenbank [Abhängigkeit(en): A1.1.1, A1.1.3]
 * **[A2.2.1]**: Ausgabe des akustischen Warnsignals bei Alarm [Abhängigkeit(en): A2.1.1]
 * **[A2.3.1]**: Ausgabe des visuellen Warnsignals bei Alarm [Abhängigkeit(en): A2.1.1]
+* **[Aa.2]**: Projektbeschreibung Smarthome by okapi
 * **[Aa.5]**: Projektschema erstellen und weiterentwickeln
 
 #### Sebastian Knoche:
