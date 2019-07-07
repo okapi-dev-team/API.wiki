@@ -1,4 +1,4 @@
-## 1. Bug-Report (Philipp, Huhnke)
+## 1. Bug-Report (Philipp Huhnke)
 
 #### Lfd. Nr.:           
 1
