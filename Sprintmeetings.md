@@ -194,7 +194,7 @@
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
 ##### Aufgetretene Probleme
-* /
+* Keine Rückmeldung auf E-Mail
 
 ### Thomas Böke:
 ##### Bearbeitet
