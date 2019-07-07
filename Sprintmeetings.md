@@ -490,7 +490,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
+* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
 ##### Geplant
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
@@ -501,7 +501,7 @@
 ### Philipp Huhnke:
 ##### Bearbeitet
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
-* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
+* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
 ##### Geplant
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
@@ -544,12 +544,13 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Aa.9]**: Libaries für Commit zusammenstellen
 ##### Aufgetretene Probleme 
 * [...]
 
 ### Thomas Böke:
 ##### Bearbeitet
-* * **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
+* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
@@ -563,7 +564,7 @@
 ### Philipp Huhnke:
 ##### Bearbeitet
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
-* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
+* **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
