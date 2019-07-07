@@ -109,5 +109,5 @@
 * **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien [warten auf Rückmeldung]
 
 ## Retrospektive
-[Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
-- Protokollierung problemhaft vgl Sprint 2
+Im Großen und Ganzen lässt sich retrospektiv für den ersten Sprint festhalten, dass die Sprintplanung im Allgemeinen gut abzuarbeiten war. Leider hatten wir bei der Umsetzung für die Protokollierung der Anmeldung und der Alarmauslösezeitpunkte etwas Probleme, sodass wir die Userstory 1 und Userstory 2 nicht abschließen konnten. Deshalb wird in Sprint 2 eine neue RFID-Scan-Methode benötigt, um dieses Problem zu lösen. <br>
+Für die in diesem Sprint behandelte Anzahl an Aufgaben, war die Wahl die Commits nur zum Abschluss des Sprints zu pushen unvorteilhaft, da die Koordination und der Austausch unter den Gruppenmitgliedern, bei einer Gruppengröße von fünf, trotz der Sprintmeetings schwierig war.
