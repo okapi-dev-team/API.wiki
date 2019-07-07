@@ -208,7 +208,6 @@
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
 ##### Geplant
-* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 * **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Aufgetretene Probleme 
 * /
@@ -258,7 +257,7 @@
 ### Sebastian Knoche:
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
-* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 ##### Geplant
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Aufgetretene Probleme 
@@ -313,6 +312,7 @@
 ### Sebastian Knoche:
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Geplant
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
@@ -377,6 +377,7 @@
 ### Sebastian Knoche:
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
@@ -445,6 +446,7 @@
 ### Sebastian Knoche:
 ##### Bearbeitet
 * **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[Ab.1]**: Praktische Erprobung des Quellcodes 
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
