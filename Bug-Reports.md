@@ -10,11 +10,12 @@ Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Button
 #### Reproduktion:       
 Start des Programms (Arduino + Processing),
 Anmeldung eines Benutzers mittels RFID-Karte,
-Abmeldung des Benutzers über die GUI
+Abmeldung des Benutzers über die GUI,
 Bewegung des Cursors über das Gebiet der Buttons für die Fenstersteuerung
 #### System:             
 macOS 10.14.5
-#### Mögliche Lösung:    [blabla]
+#### Mögliche Lösung:    
+???
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
@@ -30,13 +31,14 @@ macOS 10.14.5
 #### Bearbeiter:         
 Till Borcherding
 #### Fehlerbeschreibung: 
-Fenstertaster Funktion verändert und Servo für Fenstersteuerung hinzugefügt 
+???
 #### Reproduktion:       
-Start des Programms (Arduino + Processing),
+???
 
 #### System:             
 macOS 10.14.5
-#### Mögliche Lösung:    [blabla]
+#### Mögliche Lösung:    
+???
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
@@ -59,8 +61,7 @@ Warten auf das Übertragen von fehlerhaften Messwerten (keine Zahlen)
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors.
-Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
+Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors. Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
@@ -78,15 +79,11 @@ Sebastian Knoche
 Gleichzeitige Erfüllung der Zeitschaltuhr (Bedingung für das Runterfahren ist erfüllt) und des Dämmerungsschalters  (Bedingung für das Hochfahren ist erfüllt) führen durch die ODER-Verknüpfung zu einer endlosen Schleife des Schrittmotors
 Modus für Jalousiesteuerung (Dämmerungsschalter oder Zeitschalter) 
 #### Reproduktion:       
-Start des Programms (Arduino + Processing),
-Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird,
-Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird,
-Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
+Start des Programms (Arduino + Processing); Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird; Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird; Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter.
-Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI
+Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
