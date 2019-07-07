@@ -34,7 +34,6 @@ Till Borcherding
 ???
 #### Reproduktion:       
 ???
-
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
@@ -55,13 +54,14 @@ Thomas Böke
 #### Fehlerbeschreibung: 
 Programmfreeze (Processing) durch das Auslesen von fehlerhaften Messwerten des DHT22 Sensors
 #### Reproduktion:       
-Start des Programms (Arduino + Processing),
-Automatisches Auslesen der Temperatur und Luftfeuchtigkeit über den DHT22 Sensors,
+Start des Programms (Arduino + Processing), <br>
+Automatisches Auslesen der Temperatur und Luftfeuchtigkeit über den DHT22 Sensors, <br>
 Warten auf das Übertragen von fehlerhaften Messwerten (keine Zahlen)
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors. Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
+Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors. <br>
+Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
@@ -79,11 +79,15 @@ Sebastian Knoche
 Gleichzeitige Erfüllung der Zeitschaltuhr (Bedingung für das Runterfahren ist erfüllt) und des Dämmerungsschalters  (Bedingung für das Hochfahren ist erfüllt) führen durch die ODER-Verknüpfung zu einer endlosen Schleife des Schrittmotors
 Modus für Jalousiesteuerung (Dämmerungsschalter oder Zeitschalter) 
 #### Reproduktion:       
-Start des Programms (Arduino + Processing); Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird; Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird; Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
+Start des Programms (Arduino + Processing), <br>
+Zeit der Zeitschaltuhr so einstellen, dass die Funktion runterfahren() für die Jalousie ausgeführt wird, <br>
+Helligkeit des Dämmerungsschalters so einstellen, dass die Funktion hochfahren() für die Jalousie ausgeführt wird, <br>
+Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (ODER-Verknüpfung)
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
+Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. <br>
+Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
 #### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
 
 #### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
