@@ -1,4 +1,4 @@
-# Sprintplanung (08.06.2019)
+# Sprintplanung (07.06.2019)
 
 > Die unten aufgeführten Aufgaben folgen dem Schema: 
 > A`Userstory`.`Zielkriterium`.`Aufgabennummer` . 
