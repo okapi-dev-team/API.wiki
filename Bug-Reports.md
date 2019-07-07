@@ -1,8 +1,8 @@
 ## 1. Bug-Report (Philipp Huhnke)
 
 #### Lfd. Nr.:           
-1
-#### Revision:           
+1.
+#### Revisionsnummer:           
 ???
 #### Bearbeiter:        
 Philipp Huhnke
@@ -24,8 +24,8 @@ Auslösen der Buttons der Fenstersteuerung nur mit angezeigter GUI (Hauptbildsch
 ## 2. Bug-Report (Till Borcherding)
 
 #### Lfd. Nr.:           
-2
-#### Revision:           
+2.
+#### Revisionsnummer:           
 ???
 #### Bearbeiter:         
 Till Borcherding
@@ -48,8 +48,8 @@ Erstellung eines toggles für die Fenstersteuerung, der den Fensterstatus dauerh
 ## 3. Bug-Report (Thomas Böke)
 
 #### Lfd. Nr.:           
-3
-#### Revision:           
+3.
+#### Revisionsnummer:           
 ???
 #### Bearbeiter:         
 Thomas Böke
@@ -70,8 +70,8 @@ Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entsprich
 ## 4. Bug-Report (Sebastian Knoche)
 
 #### Lfd. Nr.:           
-4
-#### Revision:           
+4.
+#### Revisionsnummer:           
 ???
 #### Bearbeiter:         
 Sebastian Knoche
@@ -94,8 +94,8 @@ Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
 ## 5. Bug-Report (Felix Müller)
 
 #### Lfd. Nr.:           
-5
-#### Revision:           
+5.
+#### Revisionsnummer:           
 ???
 #### Bearbeiter:         
 Felix Müller
