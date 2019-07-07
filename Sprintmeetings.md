@@ -124,7 +124,7 @@
 * **[A1.1.6]**: Neue RFID-Scan-Methode für die Protokollierung
 ##### Aufgetretene Probleme
 * Die neue Scan-Methode und die Protokollierung machen weiterhin Probleme und werden in Sprint 1 voraussichtlich nicht mehr abgeschlossen.
-* Keine Rückmeldung auf E-Mail erhalten.
+* Keine Rückmeldung auf E-Mail erhalten - Gruppenentscheidung weiter mit geplanten Userstorys und Zielkriterien fortzufahren.
 
 ### Thomas Böke:
 ##### Bearbeitet
