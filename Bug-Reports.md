@@ -18,6 +18,8 @@ Klicken mit linker Maustaste
 macOS 10.14.5
 #### Mögliche Lösung:    
 Auslösen der Buttons der Fenstersteuerung nur mit angezeigter GUI (Hauptbildschirm) möglich.
+#### Überarbeiteter Code:
+Rev.Nummer: 29fe96e1c84eb178a6e39be27b3a67e1c4133b6c
 
 ***
 
@@ -42,6 +44,8 @@ LED gibt erneut Signal für geöffnetes Fenster
 macOS 10.14.5
 #### Mögliche Lösung:    
 Erstellung eines toggles für die Fenstersteuerung, der den Fensterstatus dauerhaft speichert.
+#### Überarbeiteter Code:
+Rev.Nummer: 86dbb70db3df51cf95ae3c1b76e9f38bbd79d3aa
 
 ***
 
@@ -64,6 +68,8 @@ macOS 10.14.5
 #### Mögliche Lösung:    
 Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors. <br>
 Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
+#### Überarbeiteter Code:
+Rev.Nummer: d95575cea246a6cc6d4f01b18f80bc542201a1c8
 
 ***
 
@@ -88,7 +94,9 @@ macOS 10.14.5
 #### Mögliche Lösung:    
 Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. <br>
 Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
-
+#### Überarbeiteter Code:
+Rev.Nummer: d12177ea3218615e4c5d36284b4ffabbedda8f71 (Processing) <br>
+Rev.Nummer: 7c61fdc6c8746fb0f0d19deee587386e5c932bb2 (Arduino)
 ***
 
 ## 5. Bug-Report (Felix Müller)
@@ -110,4 +118,6 @@ Fenster manuell über die GUI schließen
 macOS 10.14.5
 #### Mögliche Lösung:    
 Manuelle Fenstersteuerung über die GUI ist nur noch bei ausgeschalteter Alarmanlage möglich. <br>
-Bei eingeschalteter Alarmanlage wird das Fenster automatisch in Abhängigkeit der Sensorwerte gesteuert.
+Bei eingeschalteter Alarmanlage wird das Fenster automatisch in Abhängigkeit der Sensorwerte gesteuert. <br>
+#### Überarbeiteter Code:
+Rev.Nummer: 330d89daea5a03ef3316c4fad54d101de98c5aec
