@@ -2,45 +2,46 @@
 
 #### Lfd. Nr.:           
 1
-#### Revision:           [Revisionsnr.]
+#### Revision:           
+???
 #### Bearbeiter:        
 Philipp Huhnke
 #### Fehlerbeschreibung: 
-Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung noch vorhanden
+Nach dem Abmelden des Benutzers aus der GUI, waren die Schaltflächen der Buttons für die Fenstersteuerung nicht mehr sichtbar aber noch funktionsfähig
 #### Reproduktion:       
 Start des Programms (Arduino + Processing) ,<br>
 Anmeldung eines Benutzers mittels RFID-Karte, <br>
 Abmeldung des Benutzers über die GUI, <br>
-Bewegung des Cursors über das Gebiet der Buttons für die Fenstersteuerung
+Bewegung des Cursors über das Gebiet der Buttons für die Fenstersteuerung, <br>
+Klicken mit linker Maustaste
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-???
-#### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
-
-#### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
+Auslösen der Buttons der Fenstersteuerung nur mit angezeigter GUI (Hauptbildschirm) möglich.
 
 ***
-
 
 ## 2. Bug-Report (Till Borcherding)
 
 #### Lfd. Nr.:           
 2
-#### Revision:           [Revisionsnr.]
+#### Revision:           
+???
 #### Bearbeiter:         
 Till Borcherding
 #### Fehlerbeschreibung: 
-???
+Die GUI sendet trotz Abmeldung des Benutzers 2 noch ein Signal für das Öffnen des Fensters
 #### Reproduktion:       
-???
+Start des Programms (Arduino + Processing), <br>
+Benutzer 2 mit RFID-Karte anmelden, <br>
+Fenster über die GUI öffnen, <br>
+LED-Rückmeldung für geöffnetes Fenster abwarten, <br>
+Benutzer 2 über GUI abmelden, <br>
+LED gibt erneut Signal für geöffnetes Fenster
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-???
-#### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
-
-#### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
+Erstellung eines toggles für die Fenstersteuerung, der den Fensterstatus dauerhaft speichert.
 
 ***
 
@@ -48,7 +49,8 @@ macOS 10.14.5
 
 #### Lfd. Nr.:           
 3
-#### Revision:           [Revisionsnr.]
+#### Revision:           
+???
 #### Bearbeiter:         
 Thomas Böke
 #### Fehlerbeschreibung: 
@@ -62,9 +64,6 @@ macOS 10.14.5
 #### Mögliche Lösung:    
 Einbinden einer neuen DHT22 Bibliothek mit neuen Funktionen zum Auslesen des Sensors. <br>
 Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entspricht, werden Nullen für die Temperatur und die Luftfeuchtigkeit als Messwert übertragen.
-#### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
-
-#### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
 ***
 
@@ -72,7 +71,8 @@ Wenn der Status des ausgelesenen Messwerts nicht einem sinnvollen Wert entsprich
 
 #### Lfd. Nr.:           
 4
-#### Revision:           [Revisionsnr.]
+#### Revision:           
+???
 #### Bearbeiter:         
 Sebastian Knoche
 #### Fehlerbeschreibung: 
@@ -88,9 +88,6 @@ macOS 10.14.5
 #### Mögliche Lösung:    
 Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. <br>
 Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
-#### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
-
-#### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
 
 ***
 
@@ -98,7 +95,8 @@ Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI.
 
 #### Lfd. Nr.:           
 5
-#### Revision:           [Revisionsnr.]
+#### Revision:           
+???
 #### Bearbeiter:         
 Felix Müller
 #### Fehlerbeschreibung: 
@@ -113,6 +111,3 @@ macOS 10.14.5
 #### Mögliche Lösung:    
 Manuelle Fenstersteuerung über die GUI ist nur noch bei ausgeschalteter Alarmanlage möglich. <br>
 Bei eingeschalteter Alarmanlage wird das Fenster automatisch in Abhängigkeit der Sensorwerte gesteuert.
-#### Link zum Issue:     [(https://github.com/TUBSAPISS2018/Template/issues/1)]
-
-#### oder: Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
