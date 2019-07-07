@@ -13,6 +13,7 @@
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit [Abhängigkeit(en): A3.4.6]
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge [Abhängigkeit(en): A3.4.7]
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
+* **[Aa.9]**:Libaries für Commit zusammenstellen
 
 #### Thomas Böke:
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot [Abhängigkeit(en): A3.1.3, A3.3.5]
