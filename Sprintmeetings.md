@@ -371,6 +371,7 @@
 ##### Geplant
 * **[A5.4.2]**: Servoansteuerung des Fensters, je nach gemessenen Sensorwerten bei aktivierter Alarmanlage
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
+* **[Aa.3]**: Erneute Aktualisierung der zu bewertenden Commits im Wiki 
 ##### Aufgetretene Probleme
 * [...]
 
@@ -497,7 +498,7 @@
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
-* Korrektur von Anleitung durch andere Gruppenmitglieder
+* Korrektur von Anleitung durch weiteres Gruppenmitglied
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -518,7 +519,7 @@
 ##### Geplant
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
-* **[Aa.8]**: Anleitung ergänzen
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
@@ -590,7 +591,7 @@
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
-* **[Aa.8]**: Anleitung ergänzen
+* **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 ##### Geplant
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
