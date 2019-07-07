@@ -496,7 +496,7 @@
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 ##### Aufgetretene Probleme
-* [...]
+* Korrektur von Anleitung durch andere Gruppenmitglieder
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -516,6 +516,7 @@
 ##### Geplant
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
+* **[Aa.8]**: Anleitung ergänzen
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -525,7 +526,8 @@
 * **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
 ##### Geplant
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
-* **[Ac.1]**: Schaltplan bei Fritzing erstellen
+* **[Ac.1]**: Steckplan bei Fritzing erstellen
+* **[Aa.8]**: Anleitung ergänzen
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -559,7 +561,7 @@
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -581,6 +583,7 @@
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
+* **[Aa.8]**: Anleitung ergänzen
 ##### Geplant
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
@@ -593,7 +596,8 @@
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
 * **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
-* **[Ac.1]**: Schaltplan bei Fritzing erstellen
+* **[Ac.1]**: Steckplan bei Fritzing erstellen
+* **[Aa.8]**: Anleitung ergänzen
 ##### Geplant
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
