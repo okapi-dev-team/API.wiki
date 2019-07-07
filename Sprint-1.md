@@ -1,9 +1,9 @@
 # Sprintplanung (28.05.2019)
 
-> Die unten aufgeführten Aufgaben folgen dem Schema: 
-> A`Userstory`.`Zielkriterium`.`Aufgabennummer` . 
-> Aufgaben bezüglich der Dokumentation folgen dem Schema: 
-> A`Kleinbuchstabe`.`Aufgabennummer`
+> Die unten aufgeführten Aufgaben folgen dem Schema: <br>
+> A`Userstory`.`Zielkriterium`.`Aufgabennummer` . <br>
+> Aufgaben bezüglich der Dokumentation folgen dem Schema: <br>
+> A`Kleinbuchstabe`.`Aufgabennummer`<br>
 > Bei den Abhängigkeiten der Aufgaben werden vorangehende Abhängigkeiten von anderen Aufgaben nicht mehr mit aufgeführt
 
 ### Anwesende Gruppenmitglieder 
