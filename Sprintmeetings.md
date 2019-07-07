@@ -266,17 +266,21 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+##### Bearbeitet
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Geplant
-* [...]
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 ##### Aufgetretene Probleme 
 * [...]
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
 ##### Geplant
-* [...]
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten 
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -319,17 +323,23 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 ##### Geplant
-* [...]
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Aufgetretene Probleme 
 * [...]
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten 
 ##### Geplant
-* [...]
+* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
+* **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -378,15 +388,23 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Geplant
-* [...]
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 ##### Aufgetretene Probleme 
 * [...]
 
 ### Felix Müller:
 ##### Bearbeitet
-* [...]
+* **[A3.1.2]**: Bildschirmaufteilung der GUI ausarbeiten und einfügen
+* **[A3.2.1]**: Virtuelle Taster für die Fenstersteuerung hinzufügen
+* **[A3.3.1]**: Ausgabe der Uhrzeit und des Datums auf der GUI
+* **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten
+* **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
+* **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme 
@@ -437,11 +455,14 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
-* [...]
+* **[A3.4.2]**: Ausgabe der csv-Datei auf der graphischen Oberfläche
+* **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
+* **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
+* **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Geplant
-* [...]
+* **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 ##### Aufgetretene Probleme 
-* [...]
+* A3.3.6 wird voraussichtlich bis zum Sprintabschluss nicht mehr abgeschlossen.
 
 ### Felix Müller:
 ##### Bearbeitet
