@@ -242,7 +242,7 @@
 ##### Geplant
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -252,7 +252,7 @@
 ##### Geplant
 * **[A3.4.3]**: Übertragung der Benutzerrechte
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -261,7 +261,7 @@
 ##### Geplant
 * **[A3.4.4]**: Trennung der protokollierten Anmeldungen und Alarmauslösezeitpunkte und Anzeige des Benutzernamens auf der GUI
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
@@ -271,7 +271,7 @@
 ##### Geplant
 * **[A3.4.5]**: Dauerhafte Protokollausgabe auf der GUI für den Master bei gültigen Zugriffsrechten 
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -296,7 +296,7 @@
 ##### Geplant
 * **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02 
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -307,7 +307,7 @@
 ##### Geplant
 * **[A3.4.6]**: Zusammenfügen der Alarmanlagenfunktion mit den Funktionen der graphischen Oberfläche
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -318,7 +318,7 @@
 * **[A2.4.1]**: Zusammenfügen des Codes mit der neuen RFID-Anmeldung mit der Alarmanlagenfunktion
 * **[A2.4.2]**: Protokollierung der Auslösezeitpunkte der Alarmanlage
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
@@ -330,7 +330,7 @@
 * **[A3.3.3]**: Anzeigen des Benutzernamens dauerhaft bei gültigen Zugriffsrechten auf der GUI
 * **[A3.3.4]**: Vorübergehende Abmeldung auf der GUI mit mittlerer Maustaste
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -359,7 +359,7 @@
 ##### Geplant
 * **[A5.1.1]**: Auslesen des Sensors für die Temperatur und die Luftfeuchtigkeit 
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -373,7 +373,7 @@
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
 * **[Aa.3]**: Erneute Aktualisierung der zu bewertenden Commits im Wiki 
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -387,7 +387,7 @@
 * **[A5.3.1]**: Einschalten einer LED bei Wertunterschreitung für Bodenfeuchtigkeit
 * **[A5.4.3]**: Kombination von Bodenfeuchtigkeitssensor mit LED-Steuerung und automatischer Fenstersteuerung
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
@@ -400,7 +400,7 @@
 ##### Geplant
 * **[A5.4.1]**: Servosteuerung des Fenstermotors
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -429,7 +429,7 @@
 ##### Geplant
 * Alle Sprintaufgaben zum Sprintabschluss erledigt.
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
@@ -510,7 +510,7 @@
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -522,7 +522,7 @@
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
@@ -534,7 +534,7 @@
 * **[Aa.8]**: Anleitung ergänzen
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ***
 
@@ -554,7 +554,7 @@
 * **[Aa.9]**: Libaries für Commit zusammenstellen
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -583,7 +583,7 @@
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
-* [...]
+* /
 
 ### Sebastian Knoche:
 ##### Bearbeitet
@@ -598,7 +598,7 @@
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
-* [...]
+* /
 
 ### Felix Müller:
 ##### Bearbeitet
@@ -613,4 +613,4 @@
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
-* [...]
+* /
