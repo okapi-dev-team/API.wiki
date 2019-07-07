@@ -17,7 +17,7 @@
 * **[A1.1.1]**: Nutzerdatenbank mit Benutzername, Zugriffsrechte, RFID-Karten-ID und Pin-Code anlegen
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
 ##### Geplant
-* **[A2.1.1]**: Auslesen des Bewegungsmelders
+* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen
 ##### Aufgetretene Probleme
 * /
 
@@ -77,7 +77,7 @@
 * **[A1.1.2]**: Zwei Nutzer (voller (master) und eingeschränkter (slave) Zugang) erstellen
 * **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Geplant
-* **[A1.2.2]**: Benutzernamen beim Anmelden auf Arduino Display anzeigen lassen
+* **[A2.1.1]**: Auslesen des Bewegungsmelders
 ##### Aufgetretene Probleme 
 * /
 
