@@ -3,12 +3,12 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
-* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 ##### Geplant:
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben 
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
 ##### Aufgetretene Probleme
-* /
+* Keine Rückmeldung auf E-Mail erhalten
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -55,7 +55,7 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
-* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
 ##### Geplant:
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay 
@@ -115,7 +115,7 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[Aa.4]**: Erstellung des GloBoards und Aktualisierung der Aufgaben
-* **[Ae.1]**: E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien
+* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.3.2]**: Zugriffsrechte für unterschiedliche Benutzer eingrenzen (Zugriff auf Alarmanlage nur für Master)  
 * **[A1.4.3]**: Einfügen des Codes zum Anzeigen von Uhrzeit und Datum als Screensaver für Arduinodisplay
 ##### Geplant
@@ -181,12 +181,11 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[Ae.1]**: Erneute e_Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 ##### Geplant
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen 
 ##### Aufgetretene Probleme
-* Keine Rückmeldung auf E-Mail
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -231,12 +230,11 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 ##### Geplant
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
 ##### Aufgetretene Probleme
-* Keine Rückmeldung auf E-Mail
+* /
 
 ### Thomas Böke:
 ##### Bearbeitet
@@ -284,7 +282,6 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
 ##### Geplant
@@ -343,7 +340,6 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
 * **[A1.1.5]**: Protokollierung der Anmeldungen
@@ -410,7 +406,6 @@
 ### Till Borcherding:
 ##### Bearbeitet
 * **[A3.1.1]**: Serieller Handshake zwischen Arduino und Processing
-* **[Ae.1]**: Erneute E-Mail an P. Frost mit Rückfragen bezüglich der Userstories/Zielkriterien und Kopie an A. Dekiert, P. Pauly und die Gruppenmitglieder
 * **[A1.1.6]**: Einbinden neue RFID-Scan Methode
 * **[A1.1.4]**: Daten von RFID-Anmeldung für Protokollierung bereitstellen
 * **[A1.1.5]**: Protokollierung der Anmeldungen
