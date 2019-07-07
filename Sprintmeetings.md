@@ -484,7 +484,7 @@
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
 ##### Geplant
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
-* **[Aa.9]**: Libaries für Commit zusammenstellen
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
 * /
 
@@ -495,6 +495,7 @@
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
 * Korrektur von Anleitung durch andere Gruppenmitglieder
 
@@ -506,6 +507,7 @@
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
 * [...]
 
@@ -517,6 +519,7 @@
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
 * **[Aa.8]**: Anleitung ergänzen
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -528,6 +531,7 @@
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
 * **[Ac.1]**: Steckplan bei Fritzing erstellen
 * **[Aa.8]**: Anleitung ergänzen
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -547,6 +551,7 @@
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Aa.9]**: Libaries für Commit zusammenstellen
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -560,6 +565,7 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
 * /
 
@@ -574,6 +580,7 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
 * [...]
 
@@ -588,6 +595,7 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
 
@@ -602,5 +610,6 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme 
 * [...]
