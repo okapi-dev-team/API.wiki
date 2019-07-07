@@ -491,7 +491,7 @@
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
 ##### Geplant
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
-* **[Aa.9]**:Libaries für Commit zusammenstellen
+* **[Aa.9]**: Libaries für Commit zusammenstellen
 ##### Aufgetretene Probleme
 * /
 
@@ -507,8 +507,11 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
+* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
 ##### Geplant
+* **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
+* **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Aufgetretene Probleme
 * [...]
@@ -551,7 +554,10 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* [...]
+* * **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
+* **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
+* **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
+* **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme
@@ -559,7 +565,11 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
-* [...]
+* **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
+* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
+* **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
+* **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
+* **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme
