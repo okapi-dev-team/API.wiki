@@ -189,7 +189,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.4.1]**: Anlegen/Speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 ##### Geplant
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 ##### Aufgetretene Probleme
