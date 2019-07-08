@@ -237,7 +237,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.4.1]**: Anlegen/Speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 ##### Geplant
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
@@ -290,7 +290,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.4.1]**: Anlegen/Speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 ##### Geplant
@@ -352,7 +352,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.4.1]**: Anlegen/Speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 * **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
@@ -421,7 +421,7 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[A3.4.1]**: Anlegen/speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
+* **[A3.4.1]**: Anlegen/Speichern einer Tabelle (csv-Datei) für Uhrzeit/Datum, Ereignis und Benutzer
 * **[A3.1.3]**: Platzhalter auf der GUI für die verschiedenen Sensorwerte einfügen
 * **[A3.1.4]**: Anzeigen der Platzhalter-Werte auf der GUI
 * **[A3.3.2]**: Überarbeiten der Variablennamen für Einbinden von US01 und US02
