@@ -1,17 +1,17 @@
 ***
 
 ## Till Borcherding
-RfidScan() <br>
-aus Commit US03_25_Ard (Zeile 259-267) <br>
-Funktionsbeschreibung: Bei dieser Funktion wird der hinterlegte Kartenbesitzer nach Speicherung in einem Array ausgegeben.<br>
+String rfidScan(bool neueKarte,bool lesenKarte) <br>
+aus Commit US03_30_Ard (Zeile 275-298) <br>
+Funktionsbeschreibung: Vorhandene RFID-Karte auslesen, blockweise in Array speichern und gesamte RFID-Karten ID als String zurückgeben <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
 
 ## Thomas Böke
-UserAusgeben() <br>
-aus Commit US03_23_Ard (Zeile 112-115) <br>
-Funktionsbeschreibung: Diese Funktion gibt den erkannten Nutzer aus. <br>
+String userAusgeben(String debugStr) <br>
+aus Commit US03_28_Ard (Zeile 113-127) <br>
+Funktionsbeschreibung: Gibt angelegtes Nutzerkonto zurück bei Auswahl für Debugging <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
@@ -33,9 +33,9 @@ Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 ***
 
 ## Felix Müller
-WochentagKurz() <br> 
-aus Commit US03_24_Ard (Zeile 205-239) <br>
-Funktionsbeschreibung:<br>
+String wochentagKurz(String wochentagStr) <br> 
+aus Commit US03_29_Ard (Zeile 212-254) <br>
+Funktionsbeschreibung: Auslesen des Wochentags aus RTC und Umwandeln in Kürzel für verkürzte Anzeige auf Display <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
