@@ -12,5 +12,9 @@
 9. [[Commits]]
 10. [[Dokumentierte Funktionen]]
 11. [[Anleitung]]
+    1. [[Voraussetzung]]
+    2. [[Arduinoaufbau]]
+    3. [[Inbetriebnahme]]
+    4. [[Verwendung]]
 
 ![Okapi](https://github.com/okapi-dev-team/API/blob/master/okapi%20coding.png)
