@@ -479,6 +479,7 @@
 
 ### Till Borcherding:
 ##### Bearbeitet
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge 
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern 
@@ -492,7 +493,7 @@
 ### Thomas Böke:
 ##### Bearbeitet
 * **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
-* **[Aa.9]**: Funktionsrepräsentative Videos, sowie benötigte Screenshots der GUI für die Anleitung planen 
+* **[Aa.9]**: Funktionsrepräsentative Videos sowie benötigte Screenshots der GUI für die Anleitung planen 
 ##### Geplant
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
