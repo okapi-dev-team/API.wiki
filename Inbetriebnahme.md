@@ -4,7 +4,7 @@
 * Einfügen der heruntergeladenen Libraries in Library Ordner der Arduino IDE <br>
 * Öffnen des aktuellsten Arduino Commits (z.Z. US03_32_Ard) und des aktuellsten Processing Commits (z.Z. US03_22_Pro) <br>
 * Anpassen des seriellen Ports an den der Arduino angeschlossen ist im Processing Sketch <br>
-  * Zeile 31: Port=new Serial(this,Serial.list()[XXX],9600) <br>
-  * Für _**XXX**_ Nummer des seriellen Ports eintragen <br>
+  * Zeile 31: `Port=new Serial(this,Serial.list()[XXX],9600)` <br>
+  * Für **XXX** Nummer des seriellen Ports eintragen <br>
 * Hochladen des Arduino Commits auf den angeschlossenen Arduino <br>
 * Ausführen des Processing Commits <br>
