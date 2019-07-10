@@ -491,19 +491,21 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
+* **[Aa.9]**: Funktionsrepräsentative Videos, sowie benötigte Screenshots der GUI für die Anleitung planen 
 ##### Geplant
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
 ##### Aufgetretene Probleme
-* Korrektur von Anleitung durch weiteres Gruppenmitglied
+* /
 
 ### Philipp Huhnke:
 ##### Bearbeitet
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
 * **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben
 ##### Geplant
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
@@ -516,6 +518,7 @@
 ##### Bearbeitet
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben
 ##### Geplant
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
@@ -528,6 +531,7 @@
 ##### Bearbeitet
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
 * **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben
 ##### Geplant
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
 * **[Ac.1]**: Steckplan bei Fritzing erstellen
@@ -542,13 +546,14 @@
 ## Anwesende Gruppenmitglieder 
 ### Till Borcherding:
 ##### Bearbeitet
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
 * **[A3.4.7]**: Sortierung der gespeicherten Tabelleneinträge nach absteigendem Datum/Uhrzeit
 * **[A3.4.8]**: Restriktion der maximal anzeigbaren Protokolleinträge 
 * **[A3.3.7]**: Hoverfüllung für Button bei Überfahren mit der Maus hinzufügen und Schriftart ändern 
 * **[A3.3.8]**: Ansteuerung eines Servo-Motors für die Fenstersteuerung über die GUI 
 * **[A4.2.1]**: Auslesen RTC zur Steuerung der Jalousie
 ##### Geplant
-* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Ad.1]**: Funktionsrepräsentierende Videos und Screenshots der GUI erstellen und in Wiki einfügen  
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Aa.9]**: Libaries für Commit zusammenstellen
@@ -558,12 +563,13 @@
 
 ### Thomas Böke:
 ##### Bearbeitet
-* **[Aa.8]**: Anleitung schreiben [begonnen, aber noch nicht ganz abgeschlossen]
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
+* **[Aa.9]**: Funktionsrepräsentative Videos, sowie benötigte Screenshots der GUI für die Anleitung planen 
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot 
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04
 ##### Geplant
-* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Ad.1]**: Funktionsrepräsentierende Videos und Screenshots der GUI erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
@@ -572,13 +578,14 @@
 
 ### Philipp Huhnke:
 ##### Bearbeitet
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI 
 * **[Aa.5]**: Projektschema weiterentwickeln und fertigstellen
 * **[A4.1.2]**: Ansteuerung Stepper-Motors zum Bewegen der Jalousie
 * **[A4.4.4]**: LEDs zum Prüfen des Status der ausgewählten Jalousiesteuerung hinzufügen
 * **[Aa.3]**: Abschließende Eintragung der zu bewertenden Commits im Wiki 
 ##### Geplant
-* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Ad.1]**: Funktionsrepräsentierende Videos und Screenshots der GUI erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
@@ -587,13 +594,14 @@
 
 ### Sebastian Knoche:
 ##### Bearbeitet
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
 * **[A3.3.6]**: Bildschirmschoner vor Anmeldung eines Benutzers auf der GUI 
 * **[A4.1.1]**: Ultraschallsensor auslesen und Abstandsberechnung für Anschlagpunkte der Jalousie
 * **[A4.1.3]**: Jalousiesteuerung mit Abstandskontrolle 
 * **[A4.3.1]**: Helligkeit über Fotodiode messen
 * **[Aa.3]**: Aktualisierung der zu bewertenden Commits im Wiki 
 ##### Geplant
-* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Ad.1]**: Funktionsrepräsentierende Videos und Screenshots der GUI erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
@@ -602,13 +610,13 @@
 
 ### Felix Müller:
 ##### Bearbeitet
+* **[Aa.8]**: Anleitung für verantwortliche User-Story schreiben 
 * **[A3.3.5]**: Funktionsfähiger Abmeldebutton auf der GUI 
 * **[A3.4.9]**: Automatische Nutzerrechteaktualisierung an der GUI
 * **[A4.4.1]**: Infrarot-Fernbedienung zur Steuerung der Jalousie bei deaktivierter Alarmanlage 
 * **[Ac.1]**: Steckplan bei Fritzing erstellen
-* **[Aa.8]**: Anleitung ergänzen
 ##### Geplant
-* **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
+* **[Ad.1]**: Funktionsrepräsentierende Videos und Screenshots der GUI erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
 * **[Ab.1]**: Praktische Erprobung des Quellcodes
