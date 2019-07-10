@@ -3,21 +3,7 @@
 Okapi ist eine Homesteuerung mit der es möglich ist, ausgewählte Funktionen eines Hauses zentral zu verwalten. Sie lässt sich in zwei Hauptbestandteile aufteilen, eine Alarmanlagenfunktion und eine graphische Oberfläche (GUI), über welche verschiedene Funktionen des Hauses gesteuert und unterschiedliche Sensorwerte ausgegeben werden können. <br>
 Die Homesteuerung wird auf der Arduino-Platform realisiert und arbeitet mit einer in der Processing-Umgebung bereitgestellten graphischen Oberfläche zusammen. Dies ermöglicht eine plattformübergreifende Benutzung der Bedieneroberfläche. <br>
 
-## Voraussetzung: <br>
-#### Betriebssystem:  <br>
-* macOS Majove Version 10.14.5 <br>
-* Windows 10 Home Version 1803 <br>
-#### Erforderliche Software: <br>
-* Processing Version 3.5.3 <br>
-* Arduino Version 1.8.9 <br>
-#### Erforderliche Sensoren/Bauteile: <br>
-[Stückliste](https://github.com/okapi-dev-team/API/blob/master/Fritzing_Bill_of_Materials.pdf) <br>
-#### Compiler: <br>
-* AVR-g++ <br>
-#### Erforderliche Bibliotheken: <br>
-Link zu Libraries <br>
-#### Schaltplan: <br>
-![](https://github.com/okapi-dev-team/API/blob/master/API_Steckplatine.png)
+
 #### Inbetriebnahme: <br>
 * Installation von Arduino IDE und Processing <br>
 * Herunterladen des Code-Repositories <br>
