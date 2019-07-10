@@ -11,7 +11,7 @@ Die Homesteuerung wird auf der Arduino-Platform realisiert und arbeitet mit eine
 * Processing Version 3.5.3 <br>
 * Arduino Version 1.8.9 <br>
 #### Erforderliche Sensoren/Bauteile: <br>
-Link Stückliste <br>
+[Stückliste](https://github.com/okapi-dev-team/API/blob/master/Fritzing_Bill_of_Materials.pdf) <br>
 #### Compiler: <br>
 * AVR-g++ <br>
 #### Erforderliche Bibliotheken: <br>
@@ -56,5 +56,5 @@ Die aufgezählten Funktionen auf der graphischen Oberfläche werden sowohl bei A
 
 
 
-[Bill of Materials](https://github.com/okapi-dev-team/API/blob/master/Fritzing_Bill_of_Materials.pdf)
+
    
