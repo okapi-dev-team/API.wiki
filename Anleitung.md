@@ -26,5 +26,5 @@ Die aufgezählten Funktionen auf der graphischen Oberfläche werden sowohl bei A
 
 
 
-(https://github.com/okapi-dev-team/API/blob/master/Fritzing_Bill_of_Materials.pdf)[Stückliste]
+[https://github.com/okapi-dev-team/API/blob/master/Fritzing_Bill_of_Materials.pdf](Stückliste)
    
