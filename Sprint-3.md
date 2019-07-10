@@ -19,7 +19,6 @@
 * **[A3.1.6]**: Benennung der Sensoren auf der GUI, ausgewählte Steuerungsart der Jalousie im aktivierten Zustand grün hinterlegen, Abmeldebutton bei Betätigung rot [Abhängigkeit(en): A3.1.3, A3.3.5]
 * **[A4.4.2]**: Zusammenführen der Teilfunktionen zur allgemeinen Jalousiesteuerung in Abhängigkeit der aktuellen Sensorwerte [Abhängigkeit(en): A4.1.3, A4.2.1, A4.3.1, A4.4.1]
 * **[A4.4.3]**: Zusammenführen des Codes von US03 und US04 [Abhängigkeit(en): A3.4.9, A4.4.2]
-* **[Aa.8]**: Anleitung schreiben
 
 #### Philipp Huhnke:
 * **[A3.1.5]**: Einfügen des Codes zum Sensoren auslesen aus US05 und Anzeigen auf der GUI [Abhängigkeit(en): A3.1.4, A5.1.1, A5.2.1]
@@ -45,6 +44,7 @@
 * **[Ad.1]**: Funktionsrepräsentierende Videos erstellen und in Wiki einfügen 
 * **[Aa.6]**: Funktionsdokumentation schreiben 
 * **[Aa.7]**: Bug-Reports schreiben
+* **[Aa.8]**: Anleitung schreiben
 
 
 
