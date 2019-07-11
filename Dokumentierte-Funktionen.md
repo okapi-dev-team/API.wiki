@@ -17,7 +17,7 @@ Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 ***
 
 ## Philipp Huhnke
-BodenfeuchtigkeitMapping(int Messwert) <br> 
+Int BodenfeuchtigkeitMapping(int Messwert) <br> 
 aus Commit US03_32_Ard (Zeile 353-372) <br>
 Funktionsbeschreibung: Passt die gemessene Bodenfeuchtkeit an einen Skala von 0-100% an; falls der Wert die 100% überschreitet wird er fest auf 100% gesetzt <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
@@ -25,7 +25,7 @@ Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 ***
 
 ## Sebastian Knoche
-Abstandsbestimmung() <br>
+Long Abstandsbestimmung(long Dauer) <br>
 aus Commit US03_31_Ard (Zeile 386-399) <br>
 Funktionsbeschreibung: Berechnet die Entfernung zu einem Gegenstand anhand der vorher gemessenen Zeit einer Ultraschallwelle <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
