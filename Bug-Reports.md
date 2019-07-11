@@ -100,7 +100,7 @@ Beendigung einer der beiden Funktionen führt zum Start der anderen Funktion (OD
 #### System:             
 macOS 10.14.5
 #### Mögliche Lösung:    
-Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter. <br>
+Festlegung von unterschiedlichen Modi für die Zeitschaltuhr und den Dämmerungsschalter <br>
 Auswahl des ausschlaggebenden Modus für die Jalousiesteuerung über die GUI
 #### Überarbeiteter Code:
 Rev.Nummer: d12177ea3218615e4c5d36284b4ffabbedda8f71 (Processing) <br>
