@@ -17,17 +17,17 @@ Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 ***
 
 ## Philipp Huhnke
-MessenBodenfeuchtigkeit() <br> 
-aus Commit US03_18_Ard (Zeile 258-267) <br>
-Funktionsbeschreibung: Diese Funktion verarbeitet den Messwert des Bodenfeuchtigkeitssensors und gibt am Ende einen Wert in % zurück.<br>
+BodenfeuchtigkeitMapping(int Messwert) <br> 
+aus Commit US03_32_Ard (Zeile 353-372) <br>
+Funktionsbeschreibung: Passt die gemessene Bodenfeuchtkeit an einen Skala von 0-100% an; falls der Wert die 100% überschreitet wird er fest auf 100% gesetzt <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
 
 ## Sebastian Knoche
 Abstandsbestimmung() <br>
-aus Commit US04_01 (Zeile 9-26) <br>
-Funktionsbeschreibung: Diese Funktion wertet die Abstandssensorwerte aus und gibt immer die aktuelle Entfernung zurück.<br>
+aus Commit US03_31_Ard (Zeile 386-399) <br>
+Funktionsbeschreibung: Berechnet die Entfernung zu einem Gegenstand anhand der vorher gemessenen Zeit einer Ultraschallwelle <br>
 Link zur Funktion auf GitHub: [(github.com/TUBSAPISS2019/pm-...)]
 
 ***
