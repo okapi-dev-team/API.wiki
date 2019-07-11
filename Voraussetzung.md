@@ -1,6 +1,6 @@
 ## Voraussetzung: <br>
 #### Betriebssystem:  <br>
-* macOS Majove Version 10.14.5 <br>
+* macOS Mojave Version 10.14.5 <br>
 * Windows 10 Home Version 1803 <br>
 #### Erforderliche Software: <br>
 * Processing Version 3.5.3 <br>
