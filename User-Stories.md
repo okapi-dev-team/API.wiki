@@ -35,7 +35,7 @@ Als Rollstuhlfahrer möchte ich eine Übersicht über die einzelnen Funktionen u
 * Z3.1: Auf der graphischen Oberfläche werden die aktuellen Sensorwerte für die Temperatur, die Luftfeuchtigkeit, die Bodenfeuchtigkeit und die Helligkeit angezeigt.
 * Z3.2: Manuelle Steuerung eines Fensters im Gewächshaus über die graphische Oberfläche.
 * Z3.3: Auf der graphischen Oberfläche werden das Datum, die Uhrzeit und der Name des angemeldeten Benutzers angezeigt.
-* Z3.4: Protokollausgabe der An-/Abmeldeereignisse, sowie der Auslösezeitpunkte der Alarmanlage nur für den Benutzer mit vollen Zugriffsrechten.
+* Z3.4: Protokollausgabe der Anmeldeereignisse, sowie der Auslösezeitpunkte der Alarmanlage nur für den Benutzer mit vollen Zugriffsrechten.
 ***
 
 ## User-Story 4 (Sebastian Knoche)
